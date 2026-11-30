@@ -6,92 +6,86 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-11-29
+## 今日精选 (Today's Top Signals) · 2026-11-30
 
-### 1. [LLM.OS 发布：52 KB WebAssembly 引擎在浏览器标签页内本地运行 Qwen3.5-2B](https://tesseracted.com/experiments-llm-os/)
+### 1. [Slipwing 开源：Windows 后台运行 Claude Code / Codex 操控软件与网页，不抢鼠标](https://www.v2ex.com/t/1260955#reply0)
 
-- **原标题 / Original**: Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab
-- **评分 / Signal Score**: ⭐ `82.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#AI工具` `#开源/仓库` `#非AI/通用工具` `#Hacker News`
-- **💡 核心概要 / What It Is**: 一个约 52–82 KB 的 WebAssembly 推理引擎（LLM.OS），可在浏览器标签页内离线运行 Qwen3.5-2B 等小型语言模型，权重下载一次后所有 token 均在本机 CPU 计算，不经过服务器。
-- **🎯 推荐与借鉴 / Takeaway**: 展示了纯浏览器本地推理的工程实现路径，小模型用量化和状态缓存把每帧决策压到毫秒级，工程思路可借鉴。
+- **原标题 / Original**: 做了个 Windows 小工具：我在前台打游戏，Claude Code / Codex 在后台替我点软件和网页（开源）
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#AI工具` `#开源/仓库` `#独立开发` `#自动化` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: 一个开源的 Windows 小工具，让 Claude Code / Codex 等编码 agent 在后台操控软件和网页，前台不占用你的鼠标和窗口。
+- **🎯 推荐与借鉴 / Takeaway**: 作者针对 Windows 上 agent 操控抢鼠标的真实痛点做了开源改造，附测试数据和安装方式，工程思路可直接借鉴。
 
-### 2. [TelemetryCleaner 开源上线：免 Root 卸载国行安卓预装运营商隐私采集组件，半月获近 3800 stars](https://www.appinn.com/telemetrycleaner/)
+### 2. [nvdriver 开源：净室实现的 no_std Rust NVIDIA Linux 内核驱动，解锁 V100 显存频率](https://github.com/QuixiAI/nvdriver)
 
-- **原标题 / Original**: TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper
-- **评分 / Signal Score**: ⭐ `80.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#移动端` `#非AI/通用工具` `#GitHub`
-- **💡 核心概要 / What It Is**: TelemetryCleaner 是一款免费开源的 Android 工具，用于检测和卸载国行手机中无图标、无法常规卸载的运营商预装组件，如中国联通 SystemHelper。
-- **🎯 推荐与借鉴 / Takeaway**: 介绍了一款免 Root 卸载国行手机运营商采集组件的开源工具，对关注隐私与安卓定制的开发者有参考价值。
-
-### 3. [Peat 开源：Neon serverless Postgres 分叉，跟进 Postgres 18 和 19](https://github.com/Zabaca/peat)
-
-- **原标题 / Original**: Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
-- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#SaaS` `#GitHub` `#Hacker News`
-- **💡 核心概要 / What It Is**: Peat 是 Neon 开源 serverless Postgres 的分叉，让其存储引擎继续运行在 Postgres 18 和 19 上，并新增 Kubernetes operator 用于一键部署。
-- **🎯 推荐与借鉴 / Takeaway**: Neon 停止开源跟进后由社区续命的分叉，展示存储计算分离架构如何用 Kubernetes operator 自托管，对想自建 serverless Postgres 的团队有工程借鉴。
-
-### 4. [超五成 WordPress 站点明年 1 月将运行过保 PHP 版本：旧 PHP 生态数据解析](https://adamgreenough.net/blog/wordpress-php-versions/)
-
-- **原标题 / Original**: Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan
-- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
-- **标签 / Tags**: `#实操指南` `#现象/趋势` `#行业动态` `#安全/对齐` `#非AI/通用工具`
-- **💡 核心概要 / What It Is**: 一篇基于 WordPress.org 与 php.net 公开数据的深度分析，梳理 WordPress 站点的 PHP 版本分布与支持周期。
-
-### 5. [Xue 上线：纯静态天气模式可视化站，Zarr + Rust/wasm + WebGL2 无后端方案开源](https://www.v2ex.com/t/1260737#reply0)
-
-- **原标题 / Original**: 分享一个纯静态的天气模式可视化站：Zarr + Rust/wasm + WebGL2，数据放在 CDN 上直接读
+- **原标题 / Original**: Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs
 - **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#GitHub` `#Cloudflare` `#自动化` `#V2EX`
-- **💡 核心概要 / What It Is**: Xue（雪）是作者从今年 8 月开始做的浏览器端天气模式可视化网站，可查看 GFS、ECMWF IFS 等多种预报模式、雷达观测、卫星云图、风场粒子、探空、台风路径等，支持多模式并排对比、剖面工作台和 3D 地形。
-- **🎯 推荐与借鉴 / Takeaway**: 作者开源了纯静态天气可视化站点的完整架构，展示 Zarr + Cloudflare R2 零后端方案，对大数据量前端项目有直接工程借鉴价值。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#非AI/通用工具` `#GitHub` `#Hacker News`
+- **💡 核心概要 / What It Is**: nvdriver（nvidia_rs.ko）是净室实现的开源 no_std Rust Linux 内核驱动，可替换 NVIDIA 闭源驱动，直接跑未修改的 CUDA、PyTorch、llama.cpp 与 nvidia-smi。
 
-### 6. [Yi（易）开源：170KB Windows x64 原生自举编译器，实现字节级不动点](https://www.v2ex.com/t/1260699#reply0)
+### 3. [PicFlow 开源：用 Go 写的原生桌面图床工具，免登录支持 20+ 图床](https://www.v2ex.com/t/1260820#reply0)
 
-- **原标题 / Original**: Yi (易)：简易、变易、不易——和 AI 一起从零实现的 Windows x64 原生自举编译器（170KB，字节级不动点）
+- **原标题 / Original**: 受不了图床工具启动报错、强制登录和丑 UI，自己用 Go 写了个原生图床工具 PicFlow（开源跨平台）
+- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#非AI/通用工具` `#桌面端` `#开源/仓库` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: PicFlow 是作者用 Go + MyGo 开发的开源原生桌面图床客户端，MIT 协议发布。【商业/痛点逻辑】因 PicList 启动报错、PicGo 强制登录、UI 和内存占用不理想，作者自建免登录、密钥本地安全存储的工具，支持 Cloudflare R2、AWS S3、Imgur、GitHub、WebDAV 等 20+ 图床，可配第二目标同步备份。
+- **🎯 推荐与借鉴 / Takeaway**: 作者从桌面图床工具的启动报错和强制登录痛点出发，展示用 Go 做轻量原生客户端的工程选择。
+
+### 4. [pg_prism 开源：给 PostgreSQL 加 DuckDB 列式镜像，ClickBench 中位耗时从 372 秒降到 3.45 秒](https://www.v2ex.com/t/1260905#reply0)
+
+- **原标题 / Original**: 做了个 Postgresql 插件，完美的解决了集成 duckdb 做 OLAP 加速的痛点
 - **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#独立开发` `#AI工具` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: 一门由 AI 辅助从零实现的开源语言 Yi（易），编译器可编译自身，达成 gen1 == gen2 的字节级不动点。
-- **💰 商业模式与变现 / Business Logic**: 取《易》三义做减法，把整条原生工具链压进约 4,600 行代码，与常见依赖 GCC/Clang 的教学自举编译器区分开。
-- **🎯 推荐与借鉴 / Takeaway**: 原文展示了与 AI 协作从零跑通原生自举编译器的完整过程，对想啃底层工具链的开发者有直接的工程借鉴价值。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#SaaS` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: pg_prism 是一个 PostgreSQL 插件，为现有业务表建立本地 DuckDB 列式镜像，报表连接打开开关后仍用原表名和 SQL 查询。【商业/痛点逻辑】数据在后台从 WAL 持续同步，业务提交不用等 DuckDB，也不必另部署分析库；作者认为这解决了 pg_duckdb、pg_mooncake 等方案不能原生增删改或依赖外部数据湖的问题。
+- **🎯 推荐与借鉴 / Takeaway**: 作者用 WAL 同步加 DuckDB 列式镜像的做法，为 PG 分析查询提速提供了一条可复用的工程路径。
 
-### 7. [GRH Atlas 开源：为 47.7 万行 Lean 4 广义黎曼猜想证明做可交互图谱与 3D 依赖星云](https://www.v2ex.com/t/1260675#reply1)
+### 5. [warpsocks 开源：5 MB 容器将 Cloudflare WARP 变为 SOCKS5 代理](https://www.v2ex.com/t/1260854#reply1)
 
-- **原标题 / Original**: 给 47.7 万行 Lean 4 广义黎曼猜想证明做了个可交互图谱 & 3D 依赖星云（GRH Atlas）
+- **原标题 / Original**: warpsocks 在微型容器中将 Cloudflare WARP 用作 SOCKS5 代理
 - **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#独立开发` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: GRH Atlas，一个纯 Python 标准库（零第三方依赖）编写的静态分析与可视化生成器，针对 Levent Alpöge 与 Anthropic 团队发布的 477,124 行、803 文件、23,009 条形式化声明的 GRH Lean 4 机器证明。
-- **🎯 推荐与借鉴 / Takeaway**: 原文展示了零依赖纯 Python 做大规模代码库静态分析与可视化站点的完整思路，工程做法可直接借鉴。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#Cloudflare` `#GitHub`
+- **💡 核心概要 / What It Is**: 一个轻量容器项目，把 Cloudflare WARP 封装为支持 TCP 和 UDP 的 SOCKS5 代理。
+- **💰 商业模式与变现 / Business Logic**: 解决纯 IPv4 主机获取 IPv6 出口以及官方客户端资源占用高、速度受限的痛点。
+- **🎯 推荐与借鉴 / Takeaway**: 作者开源了把 Cloudflare WARP 封装为 SOCKS5 代理的微型容器方案，对需要海外网络出口的开发者有直接工程借鉴价值。
 
-### 8. [Knowhere 新增音视频解析：Agent 可像翻文档一样检索录音录像](https://www.v2ex.com/t/1260698#reply0)
+### 6. [Lokey 纯离线 iOS 中文输入法上架：26 键、9 键与双拼免费，Pro 一次性买断](https://www.v2ex.com/t/1260856#reply1)
 
-- **原标题 / Original**: 我给文档解析与检索工具加上了音视频解析，现在 Agent 能像翻书一样检索音视频了
-- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#AI工具` `#开源/仓库` `#独立开发` `#GitHub` `#V2EX`
-- **💡 核心概要 / What It Is**: 开发者在其文档解析与检索工具 Knowhere 中加入音视频语音解析能力，支持 11 种格式，让 Agent 能像翻长文档一样检索会议录音、播客、培训录像等资料。
-- **🎯 推荐与借鉴 / Takeaway**: 作者分享了把音视频资料纳入 Agent 检索的工程思路，结构化解析与溯源时间戳的做法值得借鉴。
+- **原标题 / Original**: 做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码
+- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#移动端` `#非AI/通用工具` `#独立开发` `#V2EX`
+- **💡 核心概要 / What It Is**: 开发者 lengond 上架纯离线 iOS 中文输入法 Lokey 1.0.1，主 App 与键盘扩展未引入 Network、CFNetwork、WebKit 等网络框架，二进制里 socket、connect、URLSession 符号为 0。
+- **🎯 推荐与借鉴 / Takeaway**: 从 iOS 中文输入法的隐私顾虑切入，作者公开零联网审计清单与词库迁移方案，工程验证思路值得借鉴。
 
-### 9. [Strata 0.2.23 更新支持 Inkling-2-Mini：4GB 显存可跑，性能比肩 Qwen3.8-27B](https://www.appinn.com/strata-0-2-23/)
+### 7. [PaperLens v0.5.19 开源：本地 OCR 桌面工具，逐段核验并导出校对文字](https://www.v2ex.com/t/1260950#reply0)
 
-- **原标题 / Original**: Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存
-- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#产品更新` `#开源/仓库` `#AI工具` `#桌面端` `#评测/基准`
-- **💡 核心概要 / What It Is**: 本地大模型推理工具 Strata 更新至 0.2.23，新增对 Thinking Machines Lab 开放权重模型 Inkling-2-Mini 的支持，提供五种模型版本。
+- **原标题 / Original**: 做了一个本地 OCR 桌面工具 PaperLens：识别 PDF / 图片，逐段核验，导出校对后的文字
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#独立开发` `#V2EX` `#GitHub`
+- **💡 核心概要 / What It Is**: PaperLens v0.5.19 开源发布，是一款在 macOS Apple Silicon 与 Windows x64 本地运行的 OCR 桌面工具，支持 PDF、扫描件、PNG、JPG 和 WebP。
+- **🎯 推荐与借鉴 / Takeaway**: 针对 OCR 结果无从判断对错的痛点，作者用双模型逐段核验加人工校对，并坦白了首次准备的磁盘与签名门槛。
 
-### 10. [Fleetlayer 发布：在多台机器上统一运行 Claude Code 与 Codex 多 Agent 的自托管框架](https://fleetlayer.ai/)
+### 8. [FluxDown 浏览器扩展配置指南：拦截下载、嗅探视频，在网盘与 B 站页面加直链下载按钮](https://www.v2ex.com/t/1260902#reply0)
 
-- **原标题 / Original**: Show HN: Fleetlayer – Framework for running many AI agents on multiple machines
-- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#开源/仓库` `#AI工具` `#自动化` `#独立开发` `#Hacker News`
-- **💡 核心概要 / What It Is**: Fleetlayer 是一个 source-available 的自托管框架，把散落在笔记本、家用服务器和 VPS 上的 Claude Code、Codex、Gemini 等 agent 会话统一连接起来，支持跨机消息、共享浏览器和文件。
-- **🎯 推荐与借鉴 / Takeaway**: 针对多机多账号运行 AI agent 的真实痛点，给出可自托管的协调层设计，权限与安全模型对工程实践有参考。
+- **原标题 / Original**: FluxDown 浏览器扩展配置指南：拦截下载、嗅探视频，用插件在网盘 / B 站页面加「直链下载」按钮
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
+- **标签 / Tags**: `#实操指南` `#开源/仓库` `#Chrome插件` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: 开源（AGPL-3.0）下载器 FluxDown 的浏览器扩展配置教程，客户端用 Rust 引擎，支持 HTTP 多线程、BT/磁力、HLS/DASH、FTP、eD2K，覆盖 Win/Mac/Linux、NAS Web 版和 Android/iOS。
+- **🎯 推荐与借鉴 / Takeaway**: 开发者亲自整理扩展配置细节，覆盖下载拦截、视频嗅探和网盘直链脚本的开启与安全设计，可作落地参考。
+
+### 9. [硅基搭子总结开源：本地扫描多 Agent 日志生成年度 AI 使用报告](https://www.v2ex.com/t/1260859#reply0)
+
+- **原标题 / Original**: 搓了个本地跨多 Agent 的统计分析工具，原本只是自己跑跑，结果功能越搓越多。大家可以玩一玩，感觉非常适合年度总结和分享社媒，纯开源纯本地运行。
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#独立开发` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: 一个开源本地 Skill 项目，扫描 Claude Code、Codex、Cursor、Gemini CLI 等本机 Agent 工具的历史日志，生成年度使用统计报告。
+- **🎯 推荐与借鉴 / Takeaway**: 作者把本地 Agent 日志做成年度统计与分享工具，工程与隐私处理思路可借鉴，也提示了 AI 使用画像的隐私边界。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-11-29 情报精选 (10 篇)](archives/2026-11-29.md)
+- [📅 2026-11-30 情报精选 (9 篇)](archives/2026-11-30.md)
+- [📅 2026-11-29 情报精选 (15 篇)](archives/2026-11-29.md)
 - [📅 2026-11-28 情报精选 (11 篇)](archives/2026-11-28.md)
 - [📅 2026-11-27 情报精选 (13 篇)](archives/2026-11-27.md)
 - [📅 2026-11-26 情报精选 (12 篇)](archives/2026-11-26.md)
