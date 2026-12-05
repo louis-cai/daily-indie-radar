@@ -6,79 +6,94 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-04
+## 今日精选 (Today's Top Signals) · 2026-12-05
 
-### 1. [ArkType 3.0 发布：集合论预编译的 TypeScript 校验器，中位快 Zod 4 达 15 倍](https://arktype.io/docs/blog/3.0)
+### 1. [Andon Labs MMM-Bench：GPT-6.2 Astra、Claude Fable 5.2 与 Gemini 4 Neon 各开5家公司，77小时内无一盈利](https://andonlabs.com/evals/mmm-bench)
 
-- **原标题 / Original**: Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator
-- **评分 / Signal Score**: ⭐ `83.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#独立开发` `#非AI/通用工具` `#Hacker News` `#GitHub`
-- **💡 核心概要 / What It Is**: ArkType 3.0 正式发布，一个基于集合论、可在构建时预编译的 TypeScript 校验器。
-- **💰 商业模式与变现 / Business Logic**: 主打此前三者只能选其二的速度、体积和快速上手，预编译后在全部 32 个基准场景中快于 Zod 4，中位数 15 倍；体积最低 1.19 kB gzipped。
-- **🎯 推荐与借鉴 / Takeaway**: 开源 TS 校验器通过预编译同时做到最快最小最小启动成本，迁移 Zod 只需一条命令加一个 prompt，工程借鉴价值高。
+- **原标题 / Original**: Make Me a Million-Bench: a benchmark where AIs build companies in the real world
+- **评分 / Signal Score**: ⭐ `81.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
+- **标签 / Tags**: `#评测/基准` `#AI工具` `#现象/趋势` `#变现` `#OpenAI` `#Anthropic` `#Google`
+- **💡 核心概要 / What It Is**: Andon Labs 推出 MMM-Bench 基准，让 GPT-6.2 Astra、Claude Fable 5.2 和 Gemini 4 Neon 各自在 Pion 平台上用 $1000 启动资金开设5家企业，77小时内自主完成选品、建站、投放和销售。
+- **🎯 推荐与借鉴 / Takeaway**: 让三个前沿模型各自开五家公司并全程监控，这篇给出了AI自主经营的完整行为数据和风险偏好拆解，工程与商业视角都可参考。
 
-### 2. [Thinpack.js 开源：Rust + QuickJS/V8 的 Node.js 单文件打包器，Hello World 仅 4 MiB](https://www.v2ex.com/t/1262148#reply0)
+### 2. [BetterSPICE 1.0.0 开源：边画电路边仿真，4,647 个信号对标 ngspice 全部通过](https://bspicesim.com/)
 
-- **原标题 / Original**: 开源了一个 Rust + QuickJS/V8 的 Node.js 单文件打包器 Thinpack.js：Hello World 4 MiB，tsc 6.5–9 MiB（对比 Bun 110 / Node SEA 150 MiB）
-- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#GitHub` `#V2EX`
-- **💡 核心概要 / What It Is**: Thinpack.js 是一个 Rust + JavaScript 编写的 Node.js 单文件打包器，围绕应用裁剪运行时，MIT 开源并已发布 v0.3.1 和 GitHub Action。
-- **🎯 推荐与借鉴 / Takeaway**: 作者开源了围绕应用裁剪 Node 运行时的打包器，附真实体积跑分与局限说明，工程思路值得 CLI 分发场景借鉴。
+- **原标题 / Original**: BetterSPICE is a free, open-source SPICE circuit simulator
+- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#GitHub` `#非AI/通用工具` `#Hacker News`
+- **💡 核心概要 / What It Is**: BetterSPICE 是一款免费开源的 SPICE 电路仿真器，画图时实时运行仿真，导线按电压着色、电流以动点显示，按 F5 可做完整的瞬态、AC、DC 和噪声分析。
+- **🎯 推荐与借鉴 / Takeaway**: 开源 SPICE 仿真器边画边仿真的交互设计，以及逐信号对标 ngspice 的验证方法论，对工程类工具开发者有借鉴意义。
 
-### 3. [PastePlus 免费开源：剪贴板、截图标注、长截图与自动运镜录屏合一，安装包不到 3MB](https://www.v2ex.com/t/1262048#reply0)
+### 3. [mszmj.com 上线：免费中文站追踪 1500+ 海外小产品真实收款](https://www.v2ex.com/t/1262428#reply0)
 
-- **原标题 / Original**: 剪贴板、截图标注、长截图、自动运镜录屏，我全塞进一个不到 3MB 的免费开源软件里
-- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#桌面端` `#开源/仓库` `#自动化` `#独立开发` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: 桌面效率工具 PastePlus，把剪贴板、截图贴图标注、长截图、录屏、待办等零碎活收进一个原生入口。
-- **💰 商业模式与变现 / Business Logic**: 因 App Store 沙盒限制核心功能，转独立分发并以 GPL v3 开源换取用户对剪贴板和屏幕权限的信任，数据全部留在本机。
-- **🎯 推荐与借鉴 / Takeaway**: 开发者亲述为何放弃 App Store 转独立分发并以开源换取信任，双端原生轻量化思路和踩坑经验值得借鉴。
+- **原标题 / Original**: 做了个追踪海外小产品真实收款的免费中文站
+- **评分 / Signal Score**: ⭐ `77.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#SaaS` `#出海` `#变现` `#Stripe` `#V2EX`
+- **💡 核心概要 / What It Is**: 一个免费的中文站，追踪海外小产品绑定的 Stripe、RevenueCat 真实收款数据，收录 1500 多个近 30 天有收款的产品，其中约 400 个是一人公司。
+- **🎯 推荐与借鉴 / Takeaway**: 作者把 TrustMRR 英文数据做了中文过滤版，独立开发者可参考其数据筛选逻辑与免费开放获客思路。
 
-### 4. [Qwen4-35B-A3B 开源发布：35B 参数仅激活 3B，原生 1M 上下文](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+### 4. [二手 Telstra 5G 路由器竟被预装 Tailscale 后门，作者自查固件并迁移 OpenWrt 25.12](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
 
-- **原标题 / Original**: Qwen4-35B-A3B
+- **原标题 / Original**: My second-hand 5G router came with a Tailscale backdoor named after me
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
+- **标签 / Tags**: `#安全/对齐` `#开源/仓库` `#非AI/通用工具` `#GitHub`
+- **💡 核心概要 / What It Is**: 作者从捷克二手平台 Bazoš 买入一台 €160 的 Telstra 5G Modem 2（Arcadyan AW1000），开机发现已被加入卖家的 Tailscale 网络，以本人姓氏命名的节点把自己的家庭 LAN 作为子网路由广播出去、开放 exit node 且密钥永不过期。
+- **🎯 推荐与借鉴 / Takeaway**: 作者以第一手取证展示二手解锁路由器可能预置后门，附自查命令清单，是软硬件安全的踩坑警示。
+
+### 5. [起价 20 万美元的 X 付费造势：Doomers AI 如何制造 AI 产品病毒式发布](https://tornikeo.com/your-attention-costs-100k/)
+
+- **原标题 / Original**: Attention Costs $100k
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 📌 growth
+- **标签 / Tags**: `#获客增长` `#现象/趋势` `#X/Twitter` `#增长` `#Hacker News`
+- **💡 核心概要 / What It Is**: 作者对 Doomers AI 付费造势业务的调查，四款 AI 产品在 X 上的看似自发爆红实为购买流量。
+- **💰 商业模式与变现 / Business Logic**: 起价从 10 万美元涨到 20 万美元，通过向 80 到 100 个买家关注的创作者账号付费，让发布在一小时内集中引爆。
+- **🎯 推荐与借鉴 / Takeaway**: 作者拆解了 X 上所谓病毒式 AI 发布的真实运作机制，读者可了解付费投放与算法时间窗如何决定冷启动曝光。
+
+### 6. [开发者用 Claude Code 两个月上线三个站：万书挑一、万影挑一、思维模型树](https://www.v2ex.com/t/1262430#reply0)
+
+- **原标题 / Original**: 不擅长前后端，用 Claude Code 两个月做了三个站：找好书、找好片、学思维模型
 - **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#模型发布` `#开源/仓库` `#AI工具`
-- **💡 核心概要 / What It Is**: Qwen 团队在 Hugging Face 发布 Qwen4-35B-A3B 开源模型权重与配置，总参数 35B、激活 3B，带视觉编码器，支持文图视频输入。
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#AI工具` `#V2EX` `#Anthropic`
+- **💡 核心概要 / What It Is**: 作者用 Claude Code 在两个月内上线三个工具站：收录 524 万本书的「万书挑一」、42 万部影视的「万影挑一」和 300 多个思维模型的「思维模型树」。
+- **🎯 推荐与借鉴 / Takeaway**: 非专业开发者用 Claude Code 两个月上线三个站，62 万行验证过程与数据核对踩坑对 AI 编程实践有直接参考价值。
 
-### 5. [DrawSolve 上线：大厂工程师用 AI 五个月写 30 万行代码做出工程计算器](https://drawsolve.com/blog/building-with-ai)
+### 7. [tinybrowser：~19 MB Rust 单二进制无头浏览器，可直接跑在浏览器里的 WebAssembly 演示](https://tinybrowser.ericc.ch/)
 
-- **原标题 / Original**: I quit big tech to build with AI
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#AI工具` `#独立开发` `#现象/趋势` `#Hacker News`
-- **💡 核心概要 / What It Is**: DrawSolve 是一款工程计算工具，上传手绘草图或白板照片并用自然语言描述问题，即可自动判断物理场景并完成计算。
-- **💰 商业模式与变现 / Business Logic**: 传统工程计算器每个需一到三天专门编码且只能回答一个问题，作者用通用 AI 管线解决组合空间过大的痛点，产品已上线并有真实工程团队测试，参考库免费开放。
+- **原标题 / Original**: Tinybrowser: A browser running directly in the browser
+- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#自动化` `#CLI` `#Chrome插件` `#Hacker News` `#GitHub`
+- **💡 核心概要 / What It Is**: tinybrowser 是一个实验性无头浏览器，打成约 19 MB 的 Rust 单二进制，也可编译为 WebAssembly 在浏览器内运行，演示中每个像素由 tinybrowser.wasm 渲染而非 iframe。
 
-### 6. [开源截图工具截墨 Jiemo 1.1.0 发布：新增滚动长截图并推出 Windows 版](https://www.v2ex.com/t/1262072#reply0)
+### 8. [OfflaneAI 上线：50 个基于 WebGPU 的浏览器端 AI 工具，文件零上传](https://offlaneai.com/)
 
-- **原标题 / Original**: 那个 macOS 无比丝滑的开源免费截图软件（Jiemo）更新了，新增支持长截图以及 Windows 版
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#独立开发` `#非AI/通用工具` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: macOS 免费开源截图软件截墨 Jiemo 发布 1.1.0 版本，新增滚动长截图功能，并由社区贡献者支持推出 Windows 版。
-- **💰 商业模式与变现 / Business Logic**: 免费开源吸引 V2EX 用户，回应社区对长截图的需求迭代。
-- **🎯 推荐与借鉴 / Takeaway**: 开源截图工具迭代实录，长截图的边界细节处理和社区贡献 Windows 版，对桌面工具开发者有工程借鉴。
-
-### 7. [ChatVault 上架 Chrome Web Store：纯本地导出 ChatGPT / Claude / Gemini 对话](https://www.v2ex.com/t/1262237#reply0)
-
-- **原标题 / Original**: 写了个纯本地导出 ChatGPT / Claude / Gemini 对话的 Chrome 插件，刚过审上架
+- **原标题 / Original**: Show HN: AI tools that run in browser via WebGPU with no uploads
 - **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#Chrome插件` `#AI工具` `#独立开发` `#变现`
-- **💡 核心概要 / What It Is**: 一款纯本地运行的 Chrome 插件 ChatVault，用于导出 ChatGPT、Claude 和 Gemini 对话。
-- **💰 商业模式与变现 / Business Logic**: 解决对话难以存成 Markdown 归档进 Obsidian 的麻烦，且不依赖后端服务器、无需注册登录，打消工作对话被上传的隐私顾虑。
-- **🎯 推荐与借鉴 / Takeaway**: 作者从多平台 AI 对话导出痛点出发，用纯本地无后端的设计切入隐私顾虑，免费加 $12 买断的定价思路可参考。
+- **标签 / Tags**: `#新出海产品` `#AI工具` `#独立开发` `#非AI/通用工具` `#Hacker News`
+- **💡 核心概要 / What It Is**: OfflaneAI 是一个收录 50 个免费工具的网站，涵盖图片处理、音视频转写剪辑、PDF 与文本工具，其中 18 个用神经网络，全部在浏览器内运行。
+- **🎯 推荐与借鉴 / Takeaway**: 作者独立维护的纯前端 AI 工具集，靠设备端推理免服务器成本，对独立开发者是免账号免订阅商业模式的参考。
 
-### 8. [Chrome 宣布 2027 年 3 月 15 日起不再信任 ECDSA P-256 CA 证书](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+### 9. [QuireKit 0.3.0 发布原生 AI PPTX 编辑器：删光 26 套模板，42 个 OOXML 命令开放给 AI](https://www.v2ex.com/t/1262347#reply0)
 
-- **原标题 / Original**: Keeping HTTPS Connections Safe in Chrome
-- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 📌 infra
-- **标签 / Tags**: `#出海基建` `#行业动态` `#政策/监管` `#安全/对齐` `#Google`
-- **💡 核心概要 / What It Is**: Chrome 官方博客宣布后量子加密迁移计划，2027 年 3 月 15 日起停止信任使用 ECDSA P-256（secp256r1）密钥的 CA 签发的 TLS 证书。
+- **原标题 / Original**: 从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT
+- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#SaaS` `#AI工具` `#独立开发` `#开源/仓库` `#非AI/通用工具` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: QuireKit 0.3.0 推出原生 PPTX 编辑器（@quirekit/pptx-editor），AI 可细改原生 .pptx 而非套模板。【商业/痛点逻辑】作者发现仅靠 DOCX 编辑器覆盖不了日常场景，且市面 AI PPT 多为模板换皮，因此删掉 26 套内置模板，拆解约 1,000 张商业 PPT 封面沉淀 L0–L8 设计资产，让 AI 有设计思路。
+- **🎯 推荐与借鉴 / Takeaway**: 原文给出从删光模板到自建设计体系的具体取舍，工程边界与评测数据对做 AI 编辑器者有借鉴。
+
+### 10. [BoltDisplay 上线：纯软件让旧 5K iMac 变身 Mac 外接显示器，5K 60Hz 4:4:4](https://www.v2ex.com/t/1262405#reply0)
+
+- **原标题 / Original**: 做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#桌面端` `#非AI/通用工具` `#独立开发` `#V2EX`
+- **💡 核心概要 / What It Is**: 一款 Mac 到 Mac 雷雳直连的纯软件工具，把 2014–2020 款 27 寸 5K iMac 变成外接显示器，无需拆机或 Luna Display 硬件棒。
+- **🎯 推荐与借鉴 / Takeaway**: 独立开发者自述如何把苹果砍掉的 Target Display Mode 做成纯软件方案，覆盖痛点分析、技术实现与买断定价思路。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-04 情报精选 (8 篇)](archives/2026-12-04.md)
+- [📅 2026-12-05 情报精选 (10 篇)](archives/2026-12-05.md)
+- [📅 2026-12-04 情报精选 (13 篇)](archives/2026-12-04.md)
 - [📅 2026-12-03 情报精选 (11 篇)](archives/2026-12-03.md)
 - [📅 2026-12-02 情报精选 (14 篇)](archives/2026-12-02.md)
 - [📅 2026-12-01 情报精选 (16 篇)](archives/2026-12-01.md)
