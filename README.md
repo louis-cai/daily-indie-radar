@@ -6,68 +6,38 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-08
+## 今日精选 (Today's Top Signals) · 2026-12-09
 
-### 1. [BizGut 发布 MCP 服务器：让 AI 助手从 468 个独立开发者生意里找相似案例和打法](https://www.v2ex.com/t/1262988#reply0)
+### 1. [Cloudflare CLI (cf) 1.0 正式发布：2900+ 命令并推荐替代 Wrangler](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
 
-- **原标题 / Original**: 给 AI 助手做了个 MCP：描述你的产品，它从 46 位独立开发者的 468 个生意里找最像的，看它们怎么获客、怎么定价
-- **评分 / Signal Score**: ⭐ `79.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#SaaS` `#AI工具` `#独立开发` `#V2EX`
-- **💡 核心概要 / What It Is**: BizGut 新上线 MCP 服务器，覆盖 46 位创始人、468 个生意、3,089 个来源，让 AI 助手直接检索独立开发者产品线、获客渠道与定价数据。
-- **🎯 推荐与借鉴 / Takeaway**: 作者展示了 MCP 加静态索引的产品调研玩法，并用真实案例说明打法和收入数据可查证，工程与调研思路都有参考价值。
+- **原标题 / Original**: Cloudflare CLI (cf) 1.0 is now generally available
+- **评分 / Signal Score**: ⭐ `80.0` / 100 | **分类**: 📌 infra
+- **标签 / Tags**: `#出海基建` `#CLI` `#Cloudflare` `#自动化` `#GitHub`
+- **💡 核心概要 / What It Is**: Cloudflare CLI（cf）1.0 正式发布（GA），官方推荐所有新老项目使用，一条命令即可从 Wrangler 迁移。【商业/痛点逻辑】面向开发者和 coding agent，提供 2900+ 条由 API Schema 生成的命令，结构化 JSON 输出、支持 --dry-run 与本地命令搜索，无需记住数千条命令或查文档。
+- **🎯 推荐与借鉴 / Takeaway**: Cloudflare 官方 CLI 正式 1.0，开发者可关注从 Wrangler 迁移到 cloudflare.config.ts 的实际收益与迁移成本。
 
-### 2. [作者开源三个纯 Swift macOS 原生小工具：剪贴板历史、访达增强、Apple Mail 本地双语翻译](https://www.v2ex.com/t/1263173#reply0)
+### 2. [uPic 2.0 上架 Mac/iOS/iPadOS：Swift 原生重写，1.x 老用户免费继承永久 Pro](https://www.v2ex.com/t/1263241#reply0)
 
-- **原标题 / Original**: 开源三个纯 Swift 写的 macOS 原生小工具：剪贴板历史、访达增强、Apple Mail 本地双语翻译
+- **原标题 / Original**: 时隔多年把 uPic 彻底原生重写了：uPic 2.0 上架 Mac / iOS / iPadOS（Mac 1.x 老用户自动免费继承永久 Pro）
+- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#桌面端` `#移动端` `#Cloudflare` `#非AI/通用工具`
+- **💡 核心概要 / What It Is**: 图床上传工具 uPic 2.0 正式上架 macOS、iOS 和 iPadOS，整个项目用 Swift / SwiftUI / SwiftData 原生重写。
+- **🎯 推荐与借鉴 / Takeaway**: 作者完整披露三端原生重构、插件体系与一次性买断加老用户免费继承的定价设计，商业与工程思路都可参考。
+
+### 3. [vlog-autocut 开源：让 Agent 看素材写故事，生成剪映专业版粗剪草稿](https://www.v2ex.com/t/1263302#reply0)
+
+- **原标题 / Original**: 素材越拍越多、越来越不想剪，于是写了个让 Agent 剪 vlog 的开源 skill
 - **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#桌面端` `#非AI/通用工具` `#开源/仓库` `#独立开发` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: 作者开源了三个纯 Swift 编写的 macOS 原生小工具：ClipboardHistory 剪贴板历史、FinderPlus 访达增强、MailTranslator 邮件本地双语翻译，均已按 MIT 协议开源。
-- **🎯 推荐与借鉴 / Takeaway**: 作者从代码零基础靠 AI 写出三个 macOS 原生工具并开源，工程上无依赖、swiftc 直编、安装包仅约 1 MB，可作轻量原生开发的参考。
-
-### 3. [Acestes Agent 开源 v3.4.4：免费桌面端替代 Grok Bot，复用 Claude Code / Gemini / 本地模型](https://www.v2ex.com/t/1263152#reply0)
-
-- **原标题 / Original**: 开源了一个免费的 Grok Bot 替代品 Acestes Agent：直接用你自己的 Claude Code / Gemini / Codex / 本地模型，支持桌面操控和 SSH 运维
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#独立开发` `#AI工具` `#非AI/通用工具` `#GitHub` `#V2EX`
-- **💡 核心概要 / What It Is**: 开发者 bradperbs 历时 3 个多月打造的免费开源跨平台桌面 Agent 客户端 Acestes Agent，当前版本 v3.4.4，作为 Grok Bot 的替代品。
-- **🎯 推荐与借鉴 / Takeaway**: 作者开源的桌面 Agent 客户端复用已有 AI 订阅省掉重复付费，工程上多运行时接管和权限隔离设计值得借鉴。
-
-### 4. [hui 开源：用 HTML/CSS/JS 写桌面应用，GPUI 原生绘制，运行时约 10 MB](https://www.v2ex.com/t/1263143#reply0)
-
-- **原标题 / Original**: 做了个小框架 hui：用 HTML/CSS/JS 写桌面应用，GPUI 原生绘制，不内置浏览器（约 10 MB）
-- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#桌面端` `#开源/仓库` `#GitHub` `#V2EX`
-- **💡 核心概要 / What It Is**: hui 是作者开源的 Rust 框架，让开发者用 HTML/CSS/JS 写桌面应用，不内嵌 WebView 或 Chromium。
-- **🎯 推荐与借鉴 / Takeaway**: 作者用 Rust 实现不带 WebView 的 Web 技术桌面运行时，对想减小桌面应用体积的开发者有工程参考价值。
-
-### 5. [MindWire 开源：页面自声明技能让 AI 直接调用网页功能，写操作需人工审批](https://www.v2ex.com/t/1262995#reply0)
-
-- **原标题 / Original**: 开源了一个让 AI 直接调用网页功能的小框架：不截图、不模拟点击，写操作要你点头才执行
-- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#独立开发` `#非AI/通用工具` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: MindWire 是一个开源前端框架，让智能体直接调用网页自行声明的「页面技能」函数，而非截图模拟点击。【商业/痛点逻辑】现有 AI 操作网页方案慢、贵、不稳定且能力无边界，给智能体更大权限又难过公司安全评审；该方案零新增权限与服务端，写操作逐条弹审批卡，提交留给用户。
-- **🎯 推荐与借鉴 / Takeaway**: 原文给出一条规避截图模拟与安全评审的 AI 网页操作路线，页面自声明技能加写操作审批的取舍值得借鉴。
-
-### 6. [HashiCorp CI 系统发现可疑活动，官方暂停新版本发布](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
-
-- **原标题 / Original**: HashiCorp Has Been Breached
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 📌 infra
-- **标签 / Tags**: `#出海基建`
-- **💡 核心概要 / What It Is**: HashiCorp 官方安全公告 HCSEC-2026-64，披露其持续集成（CI）系统出现潜在恶意活动。【商业与风险逻辑】调查重点包括软件构建、签名和分发流程所用凭据是否被未授权访问；目前未发现已发布的社区版或企业版产品被入侵的证据，但作为预防措施已限制新软件发布。
-
-### 7. [ACP Session Bridge v0.5.0 开源：把 Gemini 接进 Claude Code 的本地 MCP，支持多会话隔离与跨天续聊](https://www.v2ex.com/t/1262987#reply0)
-
-- **原标题 / Original**: 写了个把 Gemini 接进 Claude Code 的本地 MCP：多会话隔离、跨天续聊、发前预览
-- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#独立开发` `#AI工具` `#GitHub` `#V2EX`
-- **💡 核心概要 / What It Is**: ACP Session Bridge 是一个跑在本地的 MCP 桥接器，附带 Claude Code 的 /gemini Skill，可在 Claude Code 中直接调用 Gemini 进行 review。
-- **🎯 推荐与借鉴 / Takeaway**: 针对多窗口复制粘贴和跨天会话丢失的痛点，给出了会话隔离与发前预览的工程实现思路。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#自动化` `#AI工具` `#独立开发` `#GitHub`
+- **💡 核心概要 / What It Is**: 开源 Agent skill，在 Claude Code、Codex、Antigravity 等能看图的编程 Agent 中，把本地视频素材自动剪成 vlog 粗剪草稿。
+- **🎯 推荐与借鉴 / Takeaway**: 开源 skill 直接写出剪映明文草稿 JSON 而非操作界面，思路与限制披露都可作为同类 Agent 工具的工程借鉴。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-08 情报精选 (7 篇)](archives/2026-12-08.md)
+- [📅 2026-12-09 情报精选 (3 篇)](archives/2026-12-09.md)
+- [📅 2026-12-08 情报精选 (9 篇)](archives/2026-12-08.md)
 - [📅 2026-12-07 情报精选 (20 篇)](archives/2026-12-07.md)
 - [📅 2026-12-06 情报精选 (6 篇)](archives/2026-12-06.md)
 - [📅 2026-12-05 情报精选 (12 篇)](archives/2026-12-05.md)
