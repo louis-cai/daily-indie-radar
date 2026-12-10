@@ -6,38 +6,45 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-09
+## 今日精选 (Today's Top Signals) · 2026-12-10
 
-### 1. [Cloudflare CLI (cf) 1.0 正式发布：2900+ 命令并推荐替代 Wrangler](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
+### 1. [字游开源：边打字边翻译的 Mac 输入法，打中文直接出英文，完全离线](https://www.v2ex.com/t/1263498#reply0)
 
-- **原标题 / Original**: Cloudflare CLI (cf) 1.0 is now generally available
-- **评分 / Signal Score**: ⭐ `80.0` / 100 | **分类**: 📌 infra
-- **标签 / Tags**: `#出海基建` `#CLI` `#Cloudflare` `#自动化` `#GitHub`
-- **💡 核心概要 / What It Is**: Cloudflare CLI（cf）1.0 正式发布（GA），官方推荐所有新老项目使用，一条命令即可从 Wrangler 迁移。【商业/痛点逻辑】面向开发者和 coding agent，提供 2900+ 条由 API Schema 生成的命令，结构化 JSON 输出、支持 --dry-run 与本地命令搜索，无需记住数千条命令或查文档。
-- **🎯 推荐与借鉴 / Takeaway**: Cloudflare 官方 CLI 正式 1.0，开发者可关注从 Wrangler 迁移到 cloudflare.config.ts 的实际收益与迁移成本。
+- **原标题 / Original**: [分享创造] 字游：边打字边翻译的 Mac 输入法，打中文直接出英文，完全离线
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#开源/仓库` `#桌面端` `#独立开发` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: 一款 macOS 输入法「字游」，打拼音时在候选窗第二行实时显示英文译文，可整句翻译上屏。
+- **💰 商业模式与变现 / Business Logic**: 解决回邮件、聊客户时反复复制翻译的碎片化流程，把多步合成一步。
+- **🎯 推荐与借鉴 / Takeaway**: 作者分享了从自身跨语言沟通痛点出发做输入法产品的完整思路，其离线方案与开源选择可供桌面端开发者借鉴。
 
-### 2. [uPic 2.0 上架 Mac/iOS/iPadOS：Swift 原生重写，1.x 老用户免费继承永久 Pro](https://www.v2ex.com/t/1263241#reply0)
+### 2. [Zed 的 Rust UI 框架 GPUI 独立开仓并发布 crates.io 新版本](https://zed.dev/blog/gpui-own-repository)
 
-- **原标题 / Original**: 时隔多年把 uPic 彻底原生重写了：uPic 2.0 上架 Mac / iOS / iPadOS（Mac 1.x 老用户自动免费继承永久 Pro）
-- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#桌面端` `#移动端` `#Cloudflare` `#非AI/通用工具`
-- **💡 核心概要 / What It Is**: 图床上传工具 uPic 2.0 正式上架 macOS、iOS 和 iPadOS，整个项目用 Swift / SwiftUI / SwiftData 原生重写。
-- **🎯 推荐与借鉴 / Takeaway**: 作者完整披露三端原生重构、插件体系与一次性买断加老用户免费继承的定价设计，商业与工程思路都可参考。
+- **原标题 / Original**: GPUI Has Its Own Repository
+- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#GitHub`
+- **💡 核心概要 / What It Is**: Zed 编辑器团队将自研 GPU 驱动的 Rust UI 框架 GPUI 从 Zed 仓库独立出来，采用 Apache 2.0 协议开源。【商业与工程逻辑】GPUI 像游戏引擎一样把渲染交给 GPU shader，让 Zed 每个按键都在单帧内响应；新社交产品 Delta 的同一套 Rust 代码已可编译为 WebAssembly 在浏览器运行。
 
-### 3. [vlog-autocut 开源：让 Agent 看素材写故事，生成剪映专业版粗剪草稿](https://www.v2ex.com/t/1263302#reply0)
+### 3. [Anthropic 推出 Claude Artifacts 应用商店 Explore，支持复用与二次创作](https://claude.com/resources/articles/explore-artifacts)
 
-- **原标题 / Original**: 素材越拍越多、越来越不想剪，于是写了个让 Agent 剪 vlog 的开源 skill
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#自动化` `#AI工具` `#独立开发` `#GitHub`
-- **💡 核心概要 / What It Is**: 开源 Agent skill，在 Claude Code、Codex、Antigravity 等能看图的编程 Agent 中，把本地视频素材自动剪成 vlog 粗剪草稿。
-- **🎯 推荐与借鉴 / Takeaway**: 开源 skill 直接写出剪映明文草稿 JSON 而非操作界面，思路与限制披露都可作为同类 Agent 工具的工程借鉴。
+- **原标题 / Original**: Anthropic announces Explore, a Claude artifacts app store
+- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#AI工具` `#出海` `#Anthropic`
+- **💡 核心概要 / What It Is**: Anthropic 上线 Explore，一个 Claude Artifacts 应用商店，用户可浏览他人用 Claude 做的仪表盘、计算器等成果，并用 Make your own 生成自己的私有副本改造成新版本。
+
+### 4. [iDroid 开源：在 Android 上以普通应用原生运行 iOS 27](https://github.com/tiann/iDroid)
+
+- **原标题 / Original**: Run iOS 27 as an App on Android
+- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#移动端` `#非AI/通用工具` `#GitHub` `#Hacker News`
+- **💡 核心概要 / What It Is**: 开源项目 iDroid，可在 Android 设备上以普通应用（无需 root）原生运行未修改的 iOS 27 固件用户态，包括 launchd、约两百个守护进程和 SpringBoard，直到 Home Screen。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-09 情报精选 (3 篇)](archives/2026-12-09.md)
-- [📅 2026-12-08 情报精选 (9 篇)](archives/2026-12-08.md)
+- [📅 2026-12-10 情报精选 (4 篇)](archives/2026-12-10.md)
+- [📅 2026-12-09 情报精选 (7 篇)](archives/2026-12-09.md)
+- [📅 2026-12-08 情报精选 (10 篇)](archives/2026-12-08.md)
 - [📅 2026-12-07 情报精选 (20 篇)](archives/2026-12-07.md)
 - [📅 2026-12-06 情报精选 (6 篇)](archives/2026-12-06.md)
 - [📅 2026-12-05 情报精选 (12 篇)](archives/2026-12-05.md)
