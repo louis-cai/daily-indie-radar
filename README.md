@@ -6,21 +6,21 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-11
+## 今日精选 (Today's Top Signals) · 2026-12-13
 
-### 1. [PodLocal 开源本地优先 AI 播客客户端：Apple Silicon 75 倍速转写，零月费](https://www.v2ex.com/t/1263872#reply0)
+### 1. [Valve 取消 2 月 Steam 新品节后，Lumio Games 亲测全球 20 个游戏平台并整理 68 篇免费发行知识库](https://www.v2ex.com/t/1264276#reply0)
 
-- **原标题 / Original**: 开源了本地优先 AI 播客客户端与知识库 PodLocal（Apple Silicon 75 倍速转写 + 免费 iOS TestFlight + 导出 Obsidian/Notion）
-- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#独立开发` `#移动端` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: madvincent 开源了本地优先 AI 播客客户端与知识库 PodLocal，MIT 协议，主打零账号、零遥测、零月费。
-- **💰 商业模式与变现 / Business Logic**: 针对 Podwise、Snipd 等云端 AI 播客每月 $20 订阅贵、笔记数据锁在闭源云端的痛点，转写与总结全部可在本地完成，免 Key Apple Speech 或自带 API Key（存本地 Keychain）。
-- **🎯 推荐与借鉴 / Takeaway**: 作者给出了本地转写替代云端订阅的完整工程方案，含 MLX 加速与 Docker 自托管细节，可作本地优先产品的设计参考。
+- **原标题 / Original**: Valve 取消 2 月 Steam 新品节后，我花 10 天亲测全球 20 个游戏平台，整理了 68 篇免费开放发行知识库（附 AI Agent 提示词）
+- **评分 / Signal Score**: ⭐ `77.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
+- **标签 / Tags**: `#教程/实践` `#出海` `#独立开发` `#V2EX`
+- **💡 核心概要 / What It Is**: Lumio Games 团队因 Valve 取消 2 月 Steam 新品节打乱排期，花 10 天亲测国内 8 个加海外 12 个游戏平台的注册、认证、备案、提审和广告收款全流程，整理出 68 篇公开文档和 55 条真实踩坑，全部免费开放。
+- **🎯 推荐与借鉴 / Takeaway**: 作者亲测 20 个游戏平台整理出发行与提审踩坑清单，可参考主体选型和备案顺序上的避坑经验。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
+- [📅 2026-12-13 情报精选 (1 篇)](archives/2026-12-13.md)
 - [📅 2026-12-11 情报精选 (1 篇)](archives/2026-12-11.md)
 - [📅 2026-12-10 情报精选 (5 篇)](archives/2026-12-10.md)
 - [📅 2026-12-09 情报精选 (7 篇)](archives/2026-12-09.md)
