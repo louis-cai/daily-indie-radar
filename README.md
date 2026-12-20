@@ -6,21 +6,30 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-19
+## 今日精选 (Today's Top Signals) · 2026-12-20
 
-### 1. [开源 MCP 工具微信桥发布：在微信里接着用电脑上的 Codex，还能拉多个 AI 协作](https://www.v2ex.com/t/1265944#reply0)
+### 1. [ESP-DECT 开源：5 美元 ESP32-S3 不用 DECT 芯片实现 DECT 基站](https://github.com/gianklug/esp-dect)
 
-- **原标题 / Original**: [开源] 做了个微信桥，在微信里用电脑上的 Codex，还能拉几个 AI 一起干活
-- **评分 / Signal Score**: ⭐ `77.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#独立开发` `#V2EX`
-- **💡 核心概要 / What It Is**: 微信桥（weixin-bridge-mcp）是作者开源的一个 MCP 工具，把个人微信和电脑上正在运行的 AI 助手接起来，出门后可在微信里接着当前这段 Codex 对话。
-- **🎯 推荐与借鉴 / Takeaway**: 用 MCP 把个人微信接到电脑上的 Codex，展示了一种不离开微信就能远程续接电脑端 AI 会话的工程思路。
+- **原标题 / Original**: Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#GitHub` `#Hacker News`
+- **💡 核心概要 / What It Is**: ESP-DECT 让 5 美元的 ESP32-S3 把 Wi-Fi 射频当作软件定义无线电调到 DECT 频段，普通 GAP 无绳电话注册后即可通话，无需 DECT 芯片或额外射频。
+- **🎯 推荐与借鉴 / Takeaway**: 项目把 ESP32-S3 的 Wi-Fi 射频重调成 DECT 基站，为低成本硬件逆向实现完整通信协议提供了可读的工程样本。
+
+### 2. [Supergif 开源 Rust GIF 编码器，同画质下比 gifski 等省 26–32% 体积](https://github.com/jordanful/supergif)
+
+- **原标题 / Original**: Show HN: Supergif – Rethinking GIF compression 38 years later
+- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#独立开发` `#GitHub` `#Hacker News`
+- **💡 核心概要 / What It Is**: Supergif 是用 Rust 从零编写的 GIF 编码器，在 11 个 benchmark 片段上画质相当的情况下比 gifski、FFmpeg、gifsicle 少用 26–32% 字节。
+- **🎯 推荐与借鉴 / Takeaway**: 用压缩代价反推调色板的编码思路，配合公开可复现的 benchmark，为做媒体处理工具的开发者提供工程参考。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-19 情报精选 (1 篇)](archives/2026-12-19.md)
+- [📅 2026-12-20 情报精选 (2 篇)](archives/2026-12-20.md)
+- [📅 2026-12-19 情报精选 (2 篇)](archives/2026-12-19.md)
 - [📅 2026-12-13 情报精选 (1 篇)](archives/2026-12-13.md)
 - [📅 2026-12-11 情报精选 (1 篇)](archives/2026-12-11.md)
 - [📅 2026-12-10 情报精选 (5 篇)](archives/2026-12-10.md)
