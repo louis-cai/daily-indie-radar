@@ -16,13 +16,13 @@
 - **💡 核心概要 / What It Is**: ESP-DECT 让 5 美元的 ESP32-S3 把 Wi-Fi 射频当作软件定义无线电调到 DECT 频段，普通 GAP 无绳电话注册后即可通话，无需 DECT 芯片或额外射频。
 - **🎯 推荐与借鉴 / Takeaway**: 项目把 ESP32-S3 的 Wi-Fi 射频重调成 DECT 基站，为低成本硬件逆向实现完整通信协议提供了可读的工程样本。
 
-### 2. [Supergif 开源 Rust GIF 编码器，同画质下比 gifski 等省 26–32% 体积](https://github.com/jordanful/supergif)
+### 2. [Supergif 用 Rust 从零重写 GIF 编码器：同画质下体积比 gifski 小 25.8%](https://github.com/jordanful/supergif)
 
 - **原标题 / Original**: Show HN: Supergif – Rethinking GIF compression 38 years later
 - **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
 - **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#独立开发` `#GitHub` `#Hacker News`
-- **💡 核心概要 / What It Is**: Supergif 是用 Rust 从零编写的 GIF 编码器，在 11 个 benchmark 片段上画质相当的情况下比 gifski、FFmpeg、gifsicle 少用 26–32% 字节。
-- **🎯 推荐与借鉴 / Takeaway**: 用压缩代价反推调色板的编码思路，配合公开可复现的 benchmark，为做媒体处理工具的开发者提供工程参考。
+- **💡 核心概要 / What It Is**: Supergif 是用 Rust 从零实现的新 GIF 编码器，输出仍是标准 GIF89a 格式。
+- **🎯 推荐与借鉴 / Takeaway**: 用压缩成本指导调色板的编码思路，为做图像与视频工具的开发者提供了可复现的优化参考。
 
 ---
 
