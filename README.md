@@ -6,28 +6,28 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-20
+## 今日精选 (Today's Top Signals) · 2026-12-22
 
-### 1. [ESP-DECT 开源：5 美元 ESP32-S3 不用 DECT 芯片实现 DECT 基站](https://github.com/gianklug/esp-dect)
+### 1. [Apple 的 container 工具：在 Mac 上用轻量虚拟机运行 Linux 容器](https://github.com/apple/container)
 
-- **原标题 / Original**: Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
-- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#GitHub` `#Hacker News`
-- **💡 核心概要 / What It Is**: ESP-DECT 让 5 美元的 ESP32-S3 把 Wi-Fi 射频当作软件定义无线电调到 DECT 频段，普通 GAP 无绳电话注册后即可通话，无需 DECT 芯片或额外射频。
-- **🎯 推荐与借鉴 / Takeaway**: 项目把 ESP32-S3 的 Wi-Fi 射频重调成 DECT 基站，为低成本硬件逆向实现完整通信协议提供了可读的工程样本。
+- **原标题 / Original**: Apple Container (2025)
+- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#GitHub`
+- **💡 核心概要 / What It Is**: Apple 的 container 工具可在 Mac 上创建并运行 Linux 容器，容器以轻量虚拟机形式运行。【痛点与兼容】面向在 Mac 本地跑 Linux 容器的开发者，镜像遵循 OCI 规范，可从任意标准镜像仓库拉取，构建的镜像也能推送到这些仓库。
 
-### 2. [Supergif 用 Rust 从零重写 GIF 编码器：同画质下体积比 gifski 小 25.8%](https://github.com/jordanful/supergif)
+### 2. [unrefuse：面向 Pi、Claude Code 与 OpenCode 的模型拒答切换插件](https://github.com/day50-dev/unrefuse)
 
-- **原标题 / Original**: Show HN: Supergif – Rethinking GIF compression 38 years later
-- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#独立开发` `#GitHub` `#Hacker News`
-- **💡 核心概要 / What It Is**: Supergif 是用 Rust 从零实现的新 GIF 编码器，输出仍是标准 GIF89a 格式。
-- **🎯 推荐与借鉴 / Takeaway**: 用压缩成本指导调色板的编码思路，为做图像与视频工具的开发者提供了可复现的优化参考。
+- **原标题 / Original**: Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#CLI` `#自动化` `#Anthropic`
+- **💡 核心概要 / What It Is**: unrefuse 是面向 pi、opencode（2.6+）与 Claude Code 的开源插件，能在模型拒答时识别拦截、移除拒答上下文并切换其他模型重跑当前轮次。
+- **🎯 推荐与借鉴 / Takeaway**: 该项目结合安全停止信号、正则初筛与低成本模型复核识别拒答，为构建多模型容错切换与上下文重跑机制提供了工程借鉴。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
+- [📅 2026-12-22 情报精选 (2 篇)](archives/2026-12-22.md)
 - [📅 2026-12-20 情报精选 (2 篇)](archives/2026-12-20.md)
 - [📅 2026-12-19 情报精选 (2 篇)](archives/2026-12-19.md)
 - [📅 2026-12-13 情报精选 (1 篇)](archives/2026-12-13.md)
