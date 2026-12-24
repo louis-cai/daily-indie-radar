@@ -6,82 +6,101 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-23
+## 今日精选 (Today's Top Signals) · 2026-12-24
 
-### 1. [Condr 开源：无 Electron、支持 P2P 直连的原生多 Agent 工具](https://www.v2ex.com/t/1266870#reply0)
+### 1. [Neutrino-2：4.8 GB 实现前沿 26B 推理能力](https://www.fermionresearch.com/research/neutrino-2/)
 
-- **原标题 / Original**: herdr 和 orca 都很好用但是还不够, 我写了个原生的开源多 Agent 工具 Condr：无 Electron，P2P 直连
+- **原标题 / Original**: Neutrino-2: Frontier 26B Reasoning in 4.8 GB
 - **评分 / Signal Score**: ⭐ `79.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#桌面端` `#CLI` `#GitHub`
-- **💡 核心概要 / What It Is**: 开发者开源了原生多 Agent 工具 Condr，无 Electron 且支持免 VPN 的 P2P 跨网直连，用于管理多设备上的官方 CLI。桌面端基于 Rust、GPUI 与 libghostty 实现 120hz 渲染，日常占用仅 ~100M 内存，内置 Git Graph、Worktree 隔离、远程端口转发及跨设备看板协作。
-- **🎯 推荐与借鉴 / Takeaway**: 针对现有多设备编程 Agent 管理工具内存占用高且需配 VPN 的短板，项目通过全原生架构与免配置 P2P 直连完成了清晰的痛点切入。
+- **标签 / Tags**: `#模型发布` `#开源/仓库` `#AI工具` `#CLI`
+- **💡 核心概要 / What It Is**: Fermion Research 发布 26.4B 推理模型 Neutrino-2，权重压缩 11× 至 4.8 GB，在 9 项基准中保留官方版 98.8% 准确率。
+- **🎯 推荐与借鉴 / Takeaway**: 借助原生算子与 KV 缓存压缩将 26B 推理模型压至 4.8 GB 并保持高吞吐，为本地 AI 工具开发和降低推理成本提供了工程借鉴。
 
-### 2. [GitHalo v0.10.15：Rust + GPUI 开源多仓 Git 客户端及百仓切换与大 Diff 实测](https://www.v2ex.com/t/1266977#reply0)
+### 2. [anydecide：把任意 LLM 包装成 Decision API，支持判断/选择/打分](https://www.v2ex.com/t/1267347#reply0)
 
-- **原标题 / Original**: 用 Rust + GPUI 写了个开源多仓 Git 客户端 GitHalo：贴一份百仓切换和大 Diff 实测
-- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#独立开发`
-- **💡 核心概要 / What It Is**: 开发者 lusun 用 Rust 与 GPUI 开源多仓 Git 客户端 GitHalo v0.10.15，应对多仓与并行 worktree。工具直接调用本机 git CLI，支持嵌套子仓发现与大 diff 虚拟化，Apple Silicon 实测 arm64 DMG 约 14.3 MiB、100 仓切回 7.1 ms、30+ 提交聚合 diff 约 15 ms。
-- **🎯 推荐与借鉴 / Takeaway**: 作者针对多仓管理与并行 worktree 痛点打造原生客户端，其百仓切换与批量管道聚合 diff 的优化思路具有直接的工程借鉴价值。
+- **原标题 / Original**: anydecide：把任意 LLM 包装成 Decision API，支持 判断/选择/打分
+- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#Google` `#OpenAI` `#DeepSeek`
+- **💡 核心概要 / What It Is**: anydecide 把任意 LLM 封装为统一的 Decision API，对封闭式问题直接返回选项答案与概率。针对 Google 与 OpenAI 版本仅限各自平台的问题，它兼容 Gemini、OpenAI 及 Ollama、llama.cpp、vLLM、SGLang 等返回 logprobs 的后端，换后端只改一行并拒绝假概率后端。
+- **🎯 推荐与借鉴 / Takeaway**: 项目提供了将多款大模型统一封装为决策接口的工程借鉴，文中对假概率拦截和跨平台置信度差异的实测也具参考意义。
 
-### 3. [Moonshot Kimi K3.2 Flash API 文档：1M-token 上下文与 $0.30 / MTok 输入定价](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+### 3. [Airhelm 开源：用手机遥控 Claude Code / Codex 等本地 AI 编程 Agent](https://www.v2ex.com/t/1267361#reply0)
 
-- **原标题 / Original**: Moonshot Kimi 3.2 Flash
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#模型发布` `#AI工具`
-- **💡 核心概要 / What It Is**: Moonshot Kimi K3.2 Flash 定位高速低成本 API，支持 1M-token 上下文、原生图像视频输入与工具调用。
+- **原标题 / Original**: Airhelm：开源的本地 AI 编程 Agent 手机遥控台（支持 Claude Code / Codex）
+- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#CLI`
+- **💡 核心概要 / What It Is**: Airhelm 是作者开源的本地 AI 编程 Agent 手机遥控台，可在手机上看改动 Diff、审批写入与命令、按文件回滚。它针对 Agent 跑长任务时人离开电脑的痛点，免去折腾手机 SSH 与 tmux。
+- **🎯 推荐与借鉴 / Takeaway**: 作者把写前审批与移动端 Diff 做进手机遥控台，为远程管理本地 Agent 的工程取舍提供了参考。
 
-### 4. [灵言 TypeFree v4.1.0 发布：AI + Rime 输入法上线 macOS / Windows / Android 三端正式版](https://www.v2ex.com/t/1266917#reply0)
+### 4. [Devin 实测 Gemini 4 Neon 对比 Opus 5.5：基准测试测不出的差异](https://devin.ai/blog/neon-vs-opus)
 
-- **原标题 / Original**: 我用自己做的 AI + Rime 输入法写了 34.4 万字，把 macOS / Windows / Android 三端正式版全发了
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#AI工具` `#桌面端` `#移动端` `#开源/仓库`
-- **💡 核心概要 / What It Is**: 灵言 TypeFree v4.1.0 正式上线 macOS/Windows/Android 三端，是融合原生 Rime 与 AI 的输入法。产品以 15ms Fail-Open 保障输入手感，支持耳语改口、斜杠工作流、mTLS 局域网直连、离线 Qwen 0.8B 与 BYOK。
-- **🎯 推荐与借鉴 / Takeaway**: 文章拆解了跨端原生输入法的低延迟防卡顿实现与无账号离线证书买断设计，对桌面及移动端独立开发者具有工程借鉴价值。
+- **原标题 / Original**: Neon vs. Opus: we measured what benchmarks can't tell you
+- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
+- **标签 / Tags**: `#评测/基准` `#AI工具` `#Google` `#Anthropic`
+- **💡 核心概要 / What It Is**: Devin 线上 A/B 实测对比 Gemini 4 Neon 与 Opus 5.5，发现两者编码能力相近，体验差距主要来自协作风格。切至 Neon 后，任务完成率提升 4.8%、含合并 PR 的会话增加 4.4%，越界投诉和 Devin Bot 重复指令分别下降 22.1% 与 25.1%，体现了它严守边界、主动绕过阻塞并同步进度的特点。
 
-### 5. [UTM 5 为 Apple Virtualization 带来快照与一次性虚拟机](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+### 5. [Pirate Context Protocol 开源：一条 HTTPS 链接给 Web LLM 读写权限](https://github.com/thom-heinrich/piratecontextprotocol)
 
-- **原标题 / Original**: UTM 5 brings snapshots and disposable VMs to Apple Virtualization
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#移动端`
-- **💡 核心概要 / What It Is**: UTM 5（v5.0.8）为 macOS 与 iOS 虚拟机新增快照管理，并在 macOS 27 的 Apple Virtualization 后端支持不保存更改运行。
+- **原标题 / Original**: Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)
+- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#GitHub`
+- **💡 核心概要 / What It Is**: Pirate Context Protocol（PCP）是 Thom Heinrich 开源的协议，让 AI agent 通过普通 HTTPS 链接读写应用数据，权限由链接所有者设定并可随时吊销。
+- **🎯 推荐与借鉴 / Takeaway**: 用普通 HTTPS 链接把应用读写权限授予 Web Agent，权限可随时吊销，对想让自家产品接入 AI 的开发者是一个轻量思路。
 
-### 6. [Cloudflare 的 Responsible AI 页面不再声明不用用户数据训练 LLM](https://news.ycombinator.com/item?id=51016411)
+### 6. [开源 WSL2 远程 MCP 桥接方案：Gemini 桌面端与手机端零 API 费直连本机](https://www.v2ex.com/t/1267191#reply0)
 
-- **原标题 / Original**: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 📌 infra
-- **标签 / Tags**: `#出海基建` `#Cloudflare`
-- **💡 核心概要 / What It Is**: Cloudflare 的 Responsible AI 页面已移除“不自行训练 LLM、客户无需担心数据被用于训练 LLM”的相关声明。对比 archive.org 网页快照可见，该句在 12 月 8 日的页面中仍然存在，到 12 月 15 日的快照时已被删除。
+- **原标题 / Original**: 开源了一个 WSL2 远程 MCP 桥接方案：让 Gemini 桌面端/手机端零 API 费直连本机 WSL2 与内网软路由
+- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#桌面端` `#GitHub` `#Google`
+- **💡 核心概要 / What It Is**: 开源项目 gemini-wsl-mcp 把跑在 WSL2 里的 Remote MCP 服务（Streamable HTTP + OAuth 2.0 PKCE）挂进 Gemini 自定义连接器，让 Gemini 桌面端与手机端直接读写本机 WSL2 代码并执行命令。
+- **🎯 推荐与借鉴 / Takeaway**: 作者用 Python FastMCP 把 WSL2 工具链接入 Gemini 自定义连接器，复用已有订阅额度省下 API 费，部署方式可借鉴。
 
-### 7. [LingoDew 开源英文字体 Phrase Sans：不用 JS 自动三色标注 8,800+ 英语短语和习语](https://www.v2ex.com/t/1267071#reply0)
+### 7. [独立开发者上线 100% 离线 iPhone 相册整理 App「留一张」，主打本地 CLIP 找图与 4K 视频同屏对比压缩](https://www.v2ex.com/t/1267263#reply0)
 
-- **原标题 / Original**: 做了一款开源英文字体 Phrase Sans：不用一行 JS，打字时自动三色标注 8,800+ 英语短语和习语
-- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#GitHub`
-- **💡 核心概要 / What It Is**: LingoDew 开源英文字体 Phrase Sans，不依赖 JS，靠 726 KB 字体实时三色标注 8,811 个高频英语短语。词库源自 LingoDew 真实英语视频语料，面向英语学习者，含变形与可分离形式共 116,077 种形态，以蓝、紫、琥珀色标注 4,064 条短语动词、2,790 条习语和 1,957 条常用表达与连接词。
-- **🎯 推荐与借鉴 / Takeaway**: LingoDew 将自有视频语料库转为免 JS 开源字体，展示了用已有数据资产切入英语学习痛点并做轻量工程化实现的思路。
+- **原标题 / Original**: 做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码）
+- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#移动端` `#独立开发` `#出海`
+- **💡 核心概要 / What It Is**: 独立开发者用 SwiftUI 写的 iPhone 相册整理与回忆 App「留一张（KeepOne）」，已在国区及海外 App Store 上架，支持中文、英文、日文。
+- **🎯 推荐与借鉴 / Takeaway**: 从自身存储焦虑出发做纯离线相册清理，用终身买断替代周订阅，隐私定位与定价思路可借鉴。
 
-### 8. [XPilot 上架：原生嵌在 X 侧边栏的本地优先 Chrome 插件，支持曝光流速监测、替代 Twemex 与 3 个免费网页工具](https://www.v2ex.com/t/1267083#reply0)
+### 8. [用 jj 和 JayJay 彻底取代 Git 和 GitHub Desktop](https://www.v2ex.com/t/1267129#reply0)
 
-- **原标题 / Original**: 做了一个原生嵌在 X 侧边栏的本地优先 Chrome 插件 XPilot：免蓝 V 实时算每小时曝光流速 + 替代 Twemex + 3 个免费 X 网页小工具
+- **原标题 / Original**: 用 jj 和 JayJay 彻底取代 git 和 GitHub Desktop
+- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#桌面端` `#CLI` `#GitHub`
+- **💡 核心概要 / What It Is**: 开发者 hewigovens 用 jj 和自研原生客户端 JayJay 取代 Git 与 GitHub Desktop。
+- **🎯 推荐与借鉴 / Takeaway**: 作者针对多智能体并发改动与 PR 评审痛点开发原生 jj 客户端及网页 Diff，对开发工具的痛点切入很有参考价值。
+
+### 9. [Midmap 上架 Mac App Store 和微软商店：与智能体协作的信息画板](https://www.v2ex.com/t/1267367#reply0)
+
+- **原标题 / Original**: [应用分享] 为了让智能体生成的更内容易于浏览和检查，我开发上架了 Midmap
 - **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#Chrome插件` `#独立开发` `#AI工具` `#X/Twitter`
-- **💡 核心概要 / What It Is**: 原生嵌在 X 侧边栏的本地优先 Chrome 插件 XPilot 上架，支持每小时曝光流速监测、Twemex 平替与 3 个免费网页工具。产品针对总曝光误导、Twemex 停更及市面工具需第三方 OAuth 与 $29～$49/月续费的痛点，采用不收集密码和 Cookie 的本地架构，并集成离线字数体检、复用内置 Grok 拟稿排期与蓝 V 看板。
-- **🎯 推荐与借鉴 / Takeaway**: 该插件切中 Twemex 停更后的侧栏工具空白，其免 OAuth 本地优先架构与非自动续费买断定价为独立开发者提供了痛点切入参考。
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#AI工具` `#桌面端` `#V2EX`
+- **💡 核心概要 / What It Is**: Midmap 是一款与智能体协作的信息画板桌面应用，已上架 Mac App Store 和微软商店。
+- **💰 商业模式与变现 / Business Logic**: 针对智能体生成大量内容难以浏览和检查，它让智能体把信息整理成思维导图式节点看板，修改过的节点高亮显示，改动可撤回并保留完整历史版本。
+- **🎯 推荐与借鉴 / Takeaway**: 针对智能体输出过载的痛点，用节点画板做可验收的内容载体，一次性买断定价也可参考。
 
-### 9. [uTerminal 0.2.2 支持全平台连接 Mac 高性能屏幕共享，新增 Mosh 与 MCP 支持](https://www.v2ex.com/t/1266829#reply1)
+### 10. [在手机上给 Claude Code 点 Allow，放行的是哪一步？用 Anycon 修个小 bug](https://www.v2ex.com/t/1267173#reply0)
 
-- **原标题 / Original**: 可能是最好用的连 Mac 高性能桌面共享的全平台软件了 uTerminal 0.2.2,依旧免费码
-- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#产品更新` `#独立开发` `#桌面端` `#移动端` `#AI工具`
-- **💡 核心概要 / What It Is**: 全平台工具 uTerminal 0.2.2 实现苹果原生屏幕共享协议，支持跨系统连接 M 系列 Mac，解决 VNC 卡顿痛点。被连端需 macOS 14 以上并开启系统共享，新版同时支持虚拟屏、Tailscale、Mosh、MCP 及 Claude Code、Codex、Antigravity 侧栏查看。
-- **🎯 推荐与借鉴 / Takeaway**: 作者跨平台实现苹果原生屏幕共享协议以切入连 Mac 卡顿的痛点，读者可参考其基础功能免费且通过 AI 与多个同步仓库收费的思路。
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
+- **标签 / Tags**: `#实操指南` `#开源/仓库` `#AI工具` `#Anthropic`
+- **💡 核心概要 / What It Is**: 通过 Anycon 在手机端给 Claude Code 点 Allow 仅放行单次命令，且沿用开发机用户权限。因无系统级沙箱且 Allow Bash for this session 可能放行后续命令，作者用 Python 示例演示了新 worktree 配合 Always Ask 模式远程修 bug 并核对改动的流程。
+- **🎯 推荐与借鉴 / Takeaway**: 作者用实测示例拆解了手机远程审批终端命令的权限边界与无沙箱风险，对使用远程 AI 编程工具的开发者具有踩坑警示意义。
+
+### 11. [Leaflow 开源：类 Folo 前后端齐全的 RSS 阅读器，Cloudflare 即可部署](https://www.v2ex.com/t/1267152#reply0)
+
+- **原标题 / Original**: 开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#Cloudflare` `#独立开发`
+- **💡 核心概要 / What It Is**: bhwa233 开源类 Folo 全栈 RSS 阅读器 Leaflow，单 Cloudflare Worker 和 D1 即可部署。项目针对 Folo 的 AI 打扰与 BYOK 付费痛点，支持 AI 按需使用，完整集成前后端定时抓取、跨设备同步、OpenAI 格式 BYOK 及 MCP 接入。
+- **🎯 推荐与借鉴 / Takeaway**: 针对 Folo 的 AI 干扰与 BYOK 付费限制，Leaflow 的单 Worker 配 D1 免 VPS 全栈方案可供工程借鉴。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-23 情报精选 (9 篇)](archives/2026-12-23.md)
+- [📅 2026-12-24 情报精选 (11 篇)](archives/2026-12-24.md)
+- [📅 2026-12-23 情报精选 (12 篇)](archives/2026-12-23.md)
 - [📅 2026-12-22 情报精选 (4 篇)](archives/2026-12-22.md)
 - [📅 2026-12-20 情报精选 (2 篇)](archives/2026-12-20.md)
 - [📅 2026-12-19 情报精选 (2 篇)](archives/2026-12-19.md)
