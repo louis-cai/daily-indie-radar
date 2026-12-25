@@ -6,100 +6,71 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-24
+## 今日精选 (Today's Top Signals) · 2026-12-25
 
-### 1. [Neutrino-2：4.8 GB 实现前沿 26B 推理能力](https://www.fermionresearch.com/research/neutrino-2/)
+### 1. [蜜蜂家当 BeeAssets 全栈开源：已上架双端的本地优先资产追踪 App](https://www.v2ex.com/t/1267677#reply0)
 
-- **原标题 / Original**: Neutrino-2: Frontier 26B Reasoning in 4.8 GB
-- **评分 / Signal Score**: ⭐ `79.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#模型发布` `#开源/仓库` `#AI工具` `#CLI`
-- **💡 核心概要 / What It Is**: Fermion Research 发布 26.4B 推理模型 Neutrino-2，权重压缩 11× 至 4.8 GB，在 9 项基准中保留官方版 98.8% 准确率。
-- **🎯 推荐与借鉴 / Takeaway**: 借助原生算子与 KV 缓存压缩将 26B 推理模型压至 4.8 GB 并保持高吞吐，为本地 AI 工具开发和降低推理成本提供了工程借鉴。
+- **原标题 / Original**: 把上架了 App Store 和 Google Play 的多类资产追踪 App「蜜蜂家当 BeeAssets」全栈开源了（Flutter + SQLCipher + 自建 Worker）
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#独立开发` `#移动端` `#Cloudflare` `#GitHub`
+- **💡 核心概要 / What It Is**: 独立开发者把已上架 App Store 与 Google Play 的资产追踪 App 蜜蜂家当（BeeAssets）全栈源码以 GNU AGPL-3.0 开源。
+- **🎯 推荐与借鉴 / Takeaway**: 把资产追踪 App 的本地加密存储与行情聚合网关一并开源，为隐私敏感型小工具的工程取舍提供了一份可核对的样本。
 
-### 2. [anydecide：把任意 LLM 包装成 Decision API，支持判断/选择/打分](https://www.v2ex.com/t/1267347#reply0)
+### 2. [ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，建议用户重建网络](https://www.appinn.com/zerotier-security-breach-2026/)
 
-- **原标题 / Original**: anydecide：把任意 LLM 包装成 Decision API，支持 判断/选择/打分
-- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#Google` `#OpenAI` `#DeepSeek`
-- **💡 核心概要 / What It Is**: anydecide 把任意 LLM 封装为统一的 Decision API，对封闭式问题直接返回选项答案与概率。针对 Google 与 OpenAI 版本仅限各自平台的问题，它兼容 Gemini、OpenAI 及 Ollama、llama.cpp、vLLM、SGLang 等返回 logprobs 的后端，换后端只改一行并拒绝假概率后端。
-- **🎯 推荐与借鉴 / Takeaway**: 项目提供了将多款大模型统一封装为决策接口的工程借鉴，文中对假概率拦截和跨平台置信度差异的实测也具参考意义。
+- **原标题 / Original**: 紧急！ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 📌 infra
+- **标签 / Tags**: `#出海基建`
+- **💡 核心概要 / What It Is**: ZeroTier 于 12 月 25 日发布安全公告，确认官方系统遭黑客入侵，托管控制器密钥可能泄露，建议所有用户重建网络并迁移设备。【痛点逻辑】攻击者 12 月 18 日至 22 日取得未授权访问，涉及内部网络与部分账单数据，控制器私钥泄露可能绕过设备授权流程，让陌生设备加入私人网络。
+- **🎯 推荐与借鉴 / Takeaway**: ZeroTier 托管控制器密钥泄露事件暴露出组网服务的信任边界，自托管用户可据此评估自身风险。
 
-### 3. [Airhelm 开源：用手机遥控 Claude Code / Codex 等本地 AI 编程 Agent](https://www.v2ex.com/t/1267361#reply0)
+### 3. [KeyThock 开源：macOS 机械键盘音效工具，内置 8 种解压玩法](https://www.v2ex.com/t/1267581#reply0)
 
-- **原标题 / Original**: Airhelm：开源的本地 AI 编程 Agent 手机遥控台（支持 Claude Code / Codex）
+- **原标题 / Original**: 开源写了个 Mac 机械键盘音效工具 KeyThock，塞进木鱼/Lo-Fi/麻将音等 8 种解压玩法
 - **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#CLI`
-- **💡 核心概要 / What It Is**: Airhelm 是作者开源的本地 AI 编程 Agent 手机遥控台，可在手机上看改动 Diff、审批写入与命令、按文件回滚。它针对 Agent 跑长任务时人离开电脑的痛点，免去折腾手机 SSH 与 tmux。
-- **🎯 推荐与借鉴 / Takeaway**: 作者把写前审批与移动端 Diff 做进手机遥控台，为远程管理本地 Agent 的工程取舍提供了参考。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#GitHub` `#V2EX`
+- **💡 核心概要 / What It Is**: KeyThock 是一款 MIT 开源的 macOS 菜单栏机械键盘音效工具，作者基于 KeyCream fork 独立维护，已发布 v0.4.0 DMG。它针对开会、远控、外放时键盘声扰人的痛点，在微信、飞书等通话、UU 远程控制以及蓝牙耳机断连外放时自动降低音量。
+- **🎯 推荐与借鉴 / Takeaway**: 作者从商业订阅键盘音效工具的痛点切入，为通话与远控场景做自动降音量，并基于 MIT 项目 fork 独立维护。
 
-### 4. [Devin 实测 Gemini 4 Neon 对比 Opus 5.5：基准测试测不出的差异](https://devin.ai/blog/neon-vs-opus)
+### 4. [Skydive 开源平替 Kalino 上线：10MB Rust 桌面语音代理可实时操作电脑](https://www.v2ex.com/t/1267687#reply1)
 
-- **原标题 / Original**: Neon vs. Opus: we measured what benchmarks can't tell you
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
-- **标签 / Tags**: `#评测/基准` `#AI工具` `#Google` `#Anthropic`
-- **💡 核心概要 / What It Is**: Devin 线上 A/B 实测对比 Gemini 4 Neon 与 Opus 5.5，发现两者编码能力相近，体验差距主要来自协作风格。切至 Neon 后，任务完成率提升 4.8%、含合并 PR 的会话增加 4.4%，越界投诉和 Devin Bot 重复指令分别下降 22.1% 与 25.1%，体现了它严守边界、主动绕过阻塞并同步进度的特点。
-
-### 5. [Pirate Context Protocol 开源：一条 HTTPS 链接给 Web LLM 读写权限](https://github.com/thom-heinrich/piratecontextprotocol)
-
-- **原标题 / Original**: Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)
+- **原标题 / Original**: Skydive 的开源平替 Kalino 来了，可选 DeepSeek 或 Qwen4 驱动
 - **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#GitHub`
-- **💡 核心概要 / What It Is**: Pirate Context Protocol（PCP）是 Thom Heinrich 开源的协议，让 AI agent 通过普通 HTTPS 链接读写应用数据，权限由链接所有者设定并可随时吊销。
-- **🎯 推荐与借鉴 / Takeaway**: 用普通 HTTPS 链接把应用读写权限授予 Web Agent，权限可随时吊销，对想让自家产品接入 AI 的开发者是一个轻量思路。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#自动化` `#桌面端` `#V2EX` `#GitHub`
+- **💡 核心概要 / What It Is**: Kalino 是一款开源桌面语音代理，可实时语音下命令让 AI 操作电脑，是 Skydive 的开源平替。
+- **💰 商业模式与变现 / Business Logic**: 作者实测它可处理邮件列表、看帖点赞收藏等重复操作，视频里整段操作以 DeepSeek flash 跑完约花 1 美分。
+- **🎯 推荐与借鉴 / Takeaway**: 作者开源了 10MB 的 Rust 桌面语音代理，展示了用单次约 1 美分的模型调用完成电脑操作的低成本路径。
 
-### 6. [开源 WSL2 远程 MCP 桥接方案：Gemini 桌面端与手机端零 API 费直连本机](https://www.v2ex.com/t/1267191#reply0)
+### 5. [ClipStack 开源上线：AI 主力编写的 macOS 剪贴板管理器，零依赖纯本地](https://www.v2ex.com/t/1267695#reply0)
 
-- **原标题 / Original**: 开源了一个 WSL2 远程 MCP 桥接方案：让 Gemini 桌面端/手机端零 API 费直连本机 WSL2 与内网软路由
-- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#桌面端` `#GitHub` `#Google`
-- **💡 核心概要 / What It Is**: 开源项目 gemini-wsl-mcp 把跑在 WSL2 里的 Remote MCP 服务（Streamable HTTP + OAuth 2.0 PKCE）挂进 Gemini 自定义连接器，让 Gemini 桌面端与手机端直接读写本机 WSL2 代码并执行命令。
-- **🎯 推荐与借鉴 / Takeaway**: 作者用 Python FastMCP 把 WSL2 工具链接入 Gemini 自定义连接器，复用已有订阅额度省下 API 费，部署方式可借鉴。
-
-### 7. [独立开发者上线 100% 离线 iPhone 相册整理 App「留一张」，主打本地 CLIP 找图与 4K 视频同屏对比压缩](https://www.v2ex.com/t/1267263#reply0)
-
-- **原标题 / Original**: 做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码）
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#移动端` `#独立开发` `#出海`
-- **💡 核心概要 / What It Is**: 独立开发者用 SwiftUI 写的 iPhone 相册整理与回忆 App「留一张（KeepOne）」，已在国区及海外 App Store 上架，支持中文、英文、日文。
-- **🎯 推荐与借鉴 / Takeaway**: 从自身存储焦虑出发做纯离线相册清理，用终身买断替代周订阅，隐私定位与定价思路可借鉴。
-
-### 8. [用 jj 和 JayJay 彻底取代 Git 和 GitHub Desktop](https://www.v2ex.com/t/1267129#reply0)
-
-- **原标题 / Original**: 用 jj 和 JayJay 彻底取代 git 和 GitHub Desktop
-- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#桌面端` `#CLI` `#GitHub`
-- **💡 核心概要 / What It Is**: 开发者 hewigovens 用 jj 和自研原生客户端 JayJay 取代 Git 与 GitHub Desktop。
-- **🎯 推荐与借鉴 / Takeaway**: 作者针对多智能体并发改动与 PR 评审痛点开发原生 jj 客户端及网页 Diff，对开发工具的痛点切入很有参考价值。
-
-### 9. [Midmap 上架 Mac App Store 和微软商店：与智能体协作的信息画板](https://www.v2ex.com/t/1267367#reply0)
-
-- **原标题 / Original**: [应用分享] 为了让智能体生成的更内容易于浏览和检查，我开发上架了 Midmap
-- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#AI工具` `#桌面端` `#V2EX`
-- **💡 核心概要 / What It Is**: Midmap 是一款与智能体协作的信息画板桌面应用，已上架 Mac App Store 和微软商店。
-- **💰 商业模式与变现 / Business Logic**: 针对智能体生成大量内容难以浏览和检查，它让智能体把信息整理成思维导图式节点看板，修改过的节点高亮显示，改动可撤回并保留完整历史版本。
-- **🎯 推荐与借鉴 / Takeaway**: 针对智能体输出过载的痛点，用节点画板做可验收的内容载体，一次性买断定价也可参考。
-
-### 10. [在手机上给 Claude Code 点 Allow，放行的是哪一步？用 Anycon 修个小 bug](https://www.v2ex.com/t/1267173#reply0)
-
-- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
-- **标签 / Tags**: `#实操指南` `#开源/仓库` `#AI工具` `#Anthropic`
-- **💡 核心概要 / What It Is**: 通过 Anycon 在手机端给 Claude Code 点 Allow 仅放行单次命令，且沿用开发机用户权限。因无系统级沙箱且 Allow Bash for this session 可能放行后续命令，作者用 Python 示例演示了新 worktree 配合 Always Ask 模式远程修 bug 并核对改动的流程。
-- **🎯 推荐与借鉴 / Takeaway**: 作者用实测示例拆解了手机远程审批终端命令的权限边界与无沙箱风险，对使用远程 AI 编程工具的开发者具有踩坑警示意义。
-
-### 11. [Leaflow 开源：类 Folo 前后端齐全的 RSS 阅读器，Cloudflare 即可部署](https://www.v2ex.com/t/1267152#reply0)
-
-- **原标题 / Original**: 开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署
+- **原标题 / Original**: 让 AI 写了一套 macOS 原生全家桶，先分享剪贴板管理器 ClipStack：零依赖、纯本地、开源免费（帖子也是 AI 写的）
 - **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#Cloudflare` `#独立开发`
-- **💡 核心概要 / What It Is**: bhwa233 开源类 Folo 全栈 RSS 阅读器 Leaflow，单 Cloudflare Worker 和 D1 即可部署。项目针对 Folo 的 AI 打扰与 BYOK 付费痛点，支持 AI 按需使用，完整集成前后端定时抓取、跨设备同步、OpenAI 格式 BYOK 及 MCP 接入。
-- **🎯 推荐与借鉴 / Takeaway**: 针对 Folo 的 AI 干扰与 BYOK 付费限制，Leaflow 的单 Worker 配 D1 免 VPS 全栈方案可供工程借鉴。
+- **标签 / Tags**: `#开源神器` `#桌面端` `#开源/仓库` `#AI工具` `#独立开发` `#V2EX`
+- **💡 核心概要 / What It Is**: ClipStack 是一款开源免费的 macOS 原生剪贴板历史管理器，由作者 ALin1 让 AI 主力写代码、自己提需求与测试把关后上线。
+- **🎯 推荐与借鉴 / Takeaway**: 作者从自用剪贴板痛点出发，让 AI 主力写 Swift 原生工具并开源，可看零依赖与隐私优先的取舍。
+
+### 6. [Clip2MD 上线中文内容剪藏与远程 MCP 服务，复盘 4 个后端与插件踩坑点](https://www.v2ex.com/t/1267656#reply0)
+
+- **原标题 / Original**: 做了一个给中文内容和 AI Agent 用的 Markdown 剪藏服务，复盘 4 个后端与插件踩坑点（附 V2EX 30 天 Plus）
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
+- **标签 / Tags**: `#实操指南` `#独立开发` `#开源/仓库` `#SaaS` `#AI工具` `#V2EX`
+- **💡 核心概要 / What It Is**: Clip2MD（clip2.md）作者发帖复盘这套中文内容 Markdown 剪藏服务的 4 个线上踩坑点，服务把公众号、小红书、B 站、小宇宙播客等资料采集转写后，经远程 MCP 接入 Claude Code 与 Cursor。
+- **🎯 推荐与借鉴 / Takeaway**: 作者复盘远程 MCP 从有状态 SSE 切到无状态 Streamable HTTP 的取舍，以及双云 ASR 容灾与额度账本幂等做法，工程细节可借鉴。
+
+### 7. [Kona 开源：本地优先的多 Agent 桌面工作台，支持 Claude Code 与 Codex 并行](https://www.v2ex.com/t/1267527#reply0)
+
+- **原标题 / Original**: 解决一些痛点和痒点，开源一个本地优先的多 Agent 管理平台
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#桌面端` `#独立开发` `#GitHub`
+- **💡 核心概要 / What It Is**: 作者 konnga403 开源本地优先的多 Agent 桌面工作台 Kona，支持 macOS / Windows / Linux，直接驱动本机已装的 Claude Code、Codex、Pi、DeepSeek Harness 等及 18 个 ACP Agent。
+- **🎯 推荐与借鉴 / Takeaway**: 作者从多开 Coding Agent 的切换成本与代码审阅割裂出发，开源本地优先桌面工作台，其窗口交互与 Git 审阅闭环设计可供参考。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-24 情报精选 (11 篇)](archives/2026-12-24.md)
+- [📅 2026-12-25 情报精选 (7 篇)](archives/2026-12-25.md)
+- [📅 2026-12-24 情报精选 (16 篇)](archives/2026-12-24.md)
 - [📅 2026-12-23 情报精选 (12 篇)](archives/2026-12-23.md)
 - [📅 2026-12-22 情报精选 (4 篇)](archives/2026-12-22.md)
 - [📅 2026-12-20 情报精选 (2 篇)](archives/2026-12-20.md)
