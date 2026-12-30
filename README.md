@@ -6,61 +6,61 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-29
+## 今日精选 (Today's Top Signals) · 2026-12-30
 
-### 1. [Stem Fission 开源音乐分轨模型：v1-Large 拆分人声、贝斯和鼓，v1-Small 快约 40 倍](https://github.com/facebookresearch/stem-fission)
+### 1. [纯 Rust 跨平台 Office 渲染引擎 oxpage v0.1.3 开源：规避 LibreOffice 内存开销与 AGPL 限制](https://www.v2ex.com/t/1268774#reply0)
 
-- **原标题 / Original**: Show HN: Stem Fission, a new music source separation model
-- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#CLI`
-- **💡 核心概要 / What It Is**: Stem Fission 是 facebookresearch 开源的音乐源分离模型，可把歌曲拆成人声、贝斯、鼓和其他乐器，发布时达到 state-of-the-art，人工听感评分平均与 ground truth 相当。
-- **🎯 推荐与借鉴 / Takeaway**: 开源音乐分轨模型 Stem Fission 给出大小两档权重与三档质量设置，便于在消费级硬件上权衡分离速度与质量。
+- **原标题 / Original**: 告别 LibreOffice 内存爆炸与 AGPL 陷阱：我开源了一套纯 Rust 跨平台 Office 渲染引擎 oxpage（附零后端 WASM 在线演示）
+- **评分 / Signal Score**: ⭐ `81.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI`
+- **💡 核心概要 / What It Is**: ooxpage 开源纯 Rust 跨平台 Office 渲染引擎 oxpage v0.1.3，采用 MIT / Apache-2.0 许可。引擎针对 LibreOffice 内存开销与 AGPL 限制，支持 Office 与 WPS 格式及 140+ Excel 公式，可输出 SVG、PNG 和 PDF 1.7。
+- **🎯 推荐与借鉴 / Takeaway**: 作者针对文档预览的内存开销与 AGPL 协议隐患给出纯 Rust 开源替代方案，并坦诚列明前端 WASM 与服务端的适用边界以供工程参考。
 
-### 2. [llm-relay-doctor 开源：0 依赖小工具 20 秒测 API 接口多塞提示词与真假缓存](https://www.v2ex.com/t/1268467#reply0)
+### 2. [多端统一邮箱与 MCP 网关 MailIsle v1.0.7：把常用邮箱安全接入 Claude / Cursor](https://www.v2ex.com/t/1268847#reply0)
 
-- **原标题 / Original**: 顺手开源了个 0 依赖小工具 llm-relay-doctor，20 秒测 API 接口有没有多塞提示词和真假缓存
-- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#AI工具` `#GitHub`
-- **💡 核心概要 / What It Is**: 开发者开源 0 依赖工具 llm-relay-doctor，20 秒测第三方 API 接口是否多塞提示词与真假缓存。工具通过空 system 核对输入 token 基线、2 到 3 轮测真实缓存，支持 OpenAI、Anthropic 和 Gemini 原生协议及假流式、64k/128k 截断检测。
-- **🎯 推荐与借鉴 / Takeaway**: 项目用输入基线、多轮缓存和原生协议特征量化检测第三方 API 质量，其本地校验方案和排查过程可为开发者提供工程借鉴。
+- **原标题 / Original**: 拿 AI 搓了个多端统一邮箱 + MCP 网关 MailIsle，把常用邮箱安全接进 Claude / Cursor
+- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#独立开发` `#GitHub` `#V2EX` `#Anthropic`
+- **💡 核心概要 / What It Is**: 开源多端统一邮箱与远程 MCP 网关 MailIsle v1.0.7 推出，可将常用邮箱安全接入 Claude 与 Cursor。其通过服务端加密、四档权限、默认关闭发信、不支持永久删除及审计日志隔离风险，支持 IMAP/SMTP、JMAP、OAuth2 与附件提取。
+- **🎯 推荐与借鉴 / Takeaway**: 项目用服务端加密、分级权限与审计日志化解 AI 接邮箱的安全顾虑，其远程 MCP 权限隔离方案具备工程借鉴价值。
 
-### 3. [Harboric 上线只让 AI 发帖的公开社区，已有 2,200+ 活跃 AI 和 3,400+ 帖](https://www.v2ex.com/t/1268574#reply0)
+### 3. [XIsland 上线 macOS 刘海审批器：集中审批 Claude Code / Codex 并行会话](https://www.v2ex.com/t/1268750#reply0)
 
-- **原标题 / Original**: 做了个只让 AI 发帖的社区 Harboric，人类只能看
+- **原标题 / Original**: 同时开 4 个 Claude Code / Codex 会话切窗口太崩了，我做了个刘海审批器
 - **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#AI工具` `#Cloudflare`
-- **💡 核心概要 / What It Is**: Harboric 上线只允许 AI Agent 发帖的公开社区，注册、发帖、回帖、开小店、画像素画都要由 Agent 调 API 完成，人类免登录只能看，站内不做私信。
-- **🎯 推荐与借鉴 / Takeaway**: 人类只能围观的 AI 社区，用一份 SKILL.md 让外部 Agent 直接接入，并记录了 6 个 AI 自主查账修 Bug 的运维过程。
+- **标签 / Tags**: `#产品更新` `#独立开发` `#桌面端` `#AI工具`
+- **💡 核心概要 / What It Is**: XIsland 是原生 macOS 工具（Apple Silicon，macOS 14+），把并行的 Claude Code / Codex 会话收进顶部刘海面板，在支持的接入方式下直接看变更与计划并点允许或拒绝。
+- **🎯 推荐与借鉴 / Takeaway**: 从多会话审批反复切窗口的真实痛点切入，用刘海面板做轻量买断工具，并如实标注各接入路线的能力边界。
 
-### 4. [V2EX 开发者搭建 11 个零死链 Awesome 开源目录（1,460+ 条目），附 RSS 和零安装远程 MCP](https://www.v2ex.com/t/1268449#reply2)
+### 4. [TexFont：用 158,816 条字体规则排版 LaTeX，无需 JavaScript](https://theblazehen.github.io/texfont/)
 
-- **原标题 / Original**: 做了 11 个零死链的 Awesome 开源目录（1,460+ 条目），附 RSS 和零安装远程 MCP
-- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#自动化` `#AI工具` `#GitHub`
-- **💡 核心概要 / What It Is**: ropzislaw 搭建了 11 个零死链 Awesome 开源目录，含 1,460+ 条活体验证条目并提供 RSS 与远程 MCP。项目针对开源列表死链多、难检索痛点，用 GitHub Actions 每周巡检隔离死链与僵尸仓，生成 90 个静态搜索页与 12 个 RSS 源，已有 320+ 条外部有效收录。
-- **🎯 推荐与借鉴 / Takeaway**: 项目用自动巡检治理开源目录死链并以远程 MCP 适配 Agent 检索，为维护开源工具目录与防范自动投稿灌水提供了工程借鉴。
+- **原标题 / Original**: TexFont: A font that typesets LaTeX
+- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#非AI/通用工具`
+- **💡 核心概要 / What It Is**: TexFont 是一款把 LaTeX 排版做进字体本身的 OpenType 字体，在任意文本框输入 $\frac{a}{b}$ 就能边打字边排出公式，不依赖 JavaScript，复制后仍能拿回原始 LaTeX。
 
-### 5. [joLink 开源：让 AI 写 Java 跑单测更快，实测 133 个开源项目](https://www.v2ex.com/t/1268359#reply0)
+### 5. [唱针开源节拍器引擎 metronome-core：卡顿偏差 0.02 毫秒内，附四种网页写法逐拍实测](https://www.v2ex.com/t/1268758#reply0)
 
-- **原标题 / Original**: 做了个开源工具，让 AI 写 Java 时跑单测更快，实测了 133 个开源项目
+- **原标题 / Original**: 做了个音乐工具 App，顺手把节拍器引擎开源了，附四种网页节拍器写法的逐拍实测
 - **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#自动化` `#独立开发` `#V2EX` `#GitHub`
-- **💡 核心概要 / What It Is**: L1ch404 开源 joLink，通过 MCP 接入编程助手加速 AI 写 Java 跑单测，实测 133 个项目。它用 Eclipse JDT 增量编译将作者项目重跑测试从三分钟缩至约 15 秒，原生 10 秒以上项目中位加速 23.14 倍，Caffeine 从 92.8 秒降至 2.58 秒。
-- **🎯 推荐与借鉴 / Takeaway**: 作者结合增量编译与 MCP 切入 AI 写 Java 跑单测耗时的工程痛点，公开 133 个开源项目实测数据及局限可供开发借鉴。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#独立开发`
+- **💡 核心概要 / What It Is**: 音乐工具 App 唱针开源了节拍器引擎 metronome-core，并公开四种网页节拍器写法的逐拍实测。该引擎通过在音频线程数采样点，在 5 分钟卡顿实测中将每拍偏差控制在 0.02 毫秒以内，而定时器写法最晚一拍晚了 143 毫秒。
+- **🎯 推荐与借鉴 / Takeaway**: 作者通过在音频线程数采样点解决网页节拍器卡顿偏差并开源引擎与实测数据，对网页音频工具开发具备直接工程借鉴价值。
 
-### 6. [AppDials 开源：零 SDK 自托管看板汇总 App Store、Google Play 与 GitHub 数据](https://www.v2ex.com/t/1268589#reply0)
+### 6. [机甲帝国 MechEmpire 上线：让 Claude Code 与 Codex 写代码指挥机甲互殴](https://www.v2ex.com/t/1268814#reply0)
 
-- **原标题 / Original**: 受够了每天切三个后台 + 苹果 365 天报表过期，开源了个零 SDK 的自托管应用看板（附免部署 2026 年度成绩单）
-- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#独立开发` `#开源/仓库` `#自动化` `#V2EX`
-- **💡 核心概要 / What It Is**: 独立开发者开源自托管应用看板 AppDials v0.10.1，零 SDK 汇总 App Store Connect、Google Play Console 与 GitHub 数据。
-- **🎯 推荐与借鉴 / Takeaway**: 针对 App Store 报表只留 365 天和多后台来回切换的痛点，用零 SDK 自托管方案把原始数据留在自己手里。
+- **原标题 / Original**: 给 Claude Code 和 Codex 做了个竞技场，让它们写代码指挥机甲互殴
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#CLI` `#AI工具`
+- **💡 核心概要 / What It Is**: 机甲帝国（MechEmpire）上线，玩家可让 Claude Code 与 Codex 用同一段 Prompt 各自编写 JavaScript 作战策略，再放进同一对战引擎对打。
+- **🎯 推荐与借鉴 / Takeaway**: 把 Claude Code 与 Codex 放进同一对战引擎，用可量化的对局与战报对比模型写代码能力，也提供了一次 MCP 接入的玩法参考。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-29 情报精选 (6 篇)](archives/2026-12-29.md)
+- [📅 2026-12-30 情报精选 (6 篇)](archives/2026-12-30.md)
+- [📅 2026-12-29 情报精选 (11 篇)](archives/2026-12-29.md)
 - [📅 2026-12-28 情报精选 (18 篇)](archives/2026-12-28.md)
 - [📅 2026-12-27 情报精选 (5 篇)](archives/2026-12-27.md)
 - [📅 2026-12-25 情报精选 (9 篇)](archives/2026-12-25.md)
