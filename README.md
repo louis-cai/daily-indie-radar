@@ -6,60 +6,84 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2026-12-30
+## 今日精选 (Today's Top Signals) · 2026-12-31
 
-### 1. [纯 Rust 跨平台 Office 渲染引擎 oxpage v0.1.3 开源：规避 LibreOffice 内存开销与 AGPL 限制](https://www.v2ex.com/t/1268774#reply0)
+### 1. [Picgrep：图片版 ripgrep，支持 cat{2} on sofa -dog、OCR 与 CLIP 检索](https://github.com/sunmodza/picgrep)
 
-- **原标题 / Original**: 告别 LibreOffice 内存爆炸与 AGPL 陷阱：我开源了一套纯 Rust 跨平台 Office 渲染引擎 oxpage（附零后端 WASM 在线演示）
-- **评分 / Signal Score**: ⭐ `81.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI`
-- **💡 核心概要 / What It Is**: ooxpage 开源纯 Rust 跨平台 Office 渲染引擎 oxpage v0.1.3，采用 MIT / Apache-2.0 许可。引擎针对 LibreOffice 内存开销与 AGPL 限制，支持 Office 与 WPS 格式及 140+ Excel 公式，可输出 SVG、PNG 和 PDF 1.7。
-- **🎯 推荐与借鉴 / Takeaway**: 作者针对文档预览的内存开销与 AGPL 协议隐患给出纯 Rust 开源替代方案，并坦诚列明前端 WASM 与服务端的适用边界以供工程参考。
+- **原标题 / Original**: Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
+- **评分 / Signal Score**: ⭐ `86.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#CLI` `#开源/仓库` `#AI工具`
+- **💡 核心概要 / What It Is**: Picgrep 是一款本地只读的图片命令行检索工具，支持物体计数、空间位置、排除过滤、OCR 正则、查重与 CLIP 检索。针对 AI 编程代理读图消耗大量 API token 的痛点，其在 AgenticBench-V1 取得 0.953 平均 F1，API token 消耗较基线减少 3.2×。
+- **🎯 推荐与借鉴 / Takeaway**: 项目用本地短路过滤与拼图输出压低 AI 编程代理的 API token 消耗，其分级检测与 MCP 接入设计具备工程借鉴价值。
 
-### 2. [多端统一邮箱与 MCP 网关 MailIsle v1.0.7：把常用邮箱安全接入 Claude / Cursor](https://www.v2ex.com/t/1268847#reply0)
+### 2. [国内外 80 个科技官网 AI 爬虫就绪度实测：37% 国内大厂首页为空壳 SPA，PingCAP（TiDB）98 分第一（附开源数据集）](https://www.v2ex.com/t/1269069#reply0)
 
-- **原标题 / Original**: 拿 AI 搓了个多端统一邮箱 + MCP 网关 MailIsle，把常用邮箱安全接进 Claude / Cursor
-- **评分 / Signal Score**: ⭐ `76.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#独立开发` `#GitHub` `#V2EX` `#Anthropic`
-- **💡 核心概要 / What It Is**: 开源多端统一邮箱与远程 MCP 网关 MailIsle v1.0.7 推出，可将常用邮箱安全接入 Claude 与 Cursor。其通过服务端加密、四档权限、默认关闭发信、不支持永久删除及审计日志隔离风险，支持 IMAP/SMTP、JMAP、OAuth2 与附件提取。
-- **🎯 推荐与借鉴 / Takeaway**: 项目用服务端加密、分级权限与审计日志化解 AI 接邮箱的安全顾虑，其远程 MCP 权限隔离方案具备工程借鉴价值。
+- **原标题 / Original**: 扫完国内外 80 个科技官网的 AI 爬虫就绪度：37% 国内大厂首页是空壳 SPA，全场第一反而是 TiDB（附开源数据集）
+- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 📌 growth
+- **标签 / Tags**: `#评测/基准` `#SEO` `#出海` `#开源/仓库` `#独立开发` `#Cloudflare`
+- **💡 核心概要 / What It Is**: wzm111 实测 79 个国内外科技官网 AI 爬虫就绪度，国内 37% 首页为空壳 SPA，TiDB 获 98 分第一。可打分的全球 40 站与中国 27 站中位数分别为 83 和 60 分，SPA 静态空白与 Cloudflare 默认 Bot Fight Mode 边缘回 403 均会影响 AI 搜索抓取。
+- **🎯 推荐与借鉴 / Takeaway**: 实测揭示了纯 SPA 空壳与 Cloudflare 边缘拦截 403 问题，可作为出海独立站排查 AI 爬虫抓取盲区的踩坑警示。
 
-### 3. [XIsland 上线 macOS 刘海审批器：集中审批 Claude Code / Codex 并行会话](https://www.v2ex.com/t/1268750#reply0)
+### 3. [Computer, Please：凭 SSH 密钥直连的 Cloudflare 轻量 Linux 主机](https://computerplease.dev/)
 
-- **原标题 / Original**: 同时开 4 个 Claude Code / Codex 会话切窗口太崩了，我做了个刘海审批器
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#产品更新` `#独立开发` `#桌面端` `#AI工具`
-- **💡 核心概要 / What It Is**: XIsland 是原生 macOS 工具（Apple Silicon，macOS 14+），把并行的 Claude Code / Codex 会话收进顶部刘海面板，在支持的接入方式下直接看变更与计划并点允许或拒绝。
-- **🎯 推荐与借鉴 / Takeaway**: 从多会话审批反复切窗口的真实痛点切入，用刘海面板做轻量买断工具，并如实标注各接入路线的能力边界。
+- **原标题 / Original**: Computer, Please
+- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#Cloudflare` `#AI工具` `#CLI`
+- **💡 核心概要 / What It Is**: Computer, Please 是凭 SSH 密钥免注册直连的轻量 Linux 主机，按密钥指纹持久化专属磁盘。底层基于 Cloudflare Durable Object 与 SQLite，以 unkernel 运行 WebAssembly Linux、kwemu 模拟 aarch64，提供 Alpine、Bash 与外网。
+- **🎯 推荐与借鉴 / Takeaway**: 用 SSH 密钥指纹实现免注册鉴权并将模型凭证隔离在虚拟机外的 Cloudflare 架构，为轻量云端开发工具提供了具体的工程借鉴。
 
-### 4. [TexFont：用 158,816 条字体规则排版 LaTeX，无需 JavaScript](https://theblazehen.github.io/texfont/)
+### 4. [答案阅读（LeafRead）靠 AI 重构底层：开源 C++20 无 WebView 排版引擎 ReaderCore v3.0.1](https://www.v2ex.com/t/1269029#reply0)
 
-- **原标题 / Original**: TexFont: A font that typesets LaTeX
-- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#非AI/通用工具`
-- **💡 核心概要 / What It Is**: TexFont 是一款把 LaTeX 排版做进字体本身的 OpenType 字体，在任意文本框输入 $\frac{a}{b}$ 就能边打字边排出公式，不依赖 JavaScript，复制后仍能拿回原始 LaTeX。
+- **原标题 / Original**: 早期踩坑无数的阅读器项目，靠 AI 彻底重构了底层：开源 C++20 无 WebView 排版引擎 ReaderCore + 答案阅读
+- **评分 / Signal Score**: ⭐ `75.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#独立开发` `#移动端` `#桌面端`
+- **💡 核心概要 / What It Is**: 答案阅读（LeafRead）作者靠 AI 用 C++20 重构底层，开源无 WebView 排版引擎 ReaderCore v3.0.1。引擎经 C ABI 编译至 iOS/macOS/Android/鸿蒙/WebAssembly，解决跨端排版与划线偏移，同字体渲染 PNG SHA-256 逐像素一致。
+- **🎯 推荐与借鉴 / Takeaway**: 作者用 C++20 重构无 WebView 的跨端排版引擎并实现多端逐像素一致，其架构选型与开源双授权模式可供客户端开发工程借鉴。
 
-### 5. [唱针开源节拍器引擎 metronome-core：卡顿偏差 0.02 毫秒内，附四种网页写法逐拍实测](https://www.v2ex.com/t/1268758#reply0)
+### 5. [Claude Desktop 缓存证据：Sift Science 追踪信标接收明文私密对话标题](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 
-- **原标题 / Original**: 做了个音乐工具 App，顺手把节拍器引擎开源了，附四种网页节拍器写法的逐拍实测
+- **原标题 / Original**: Claude Sift Beacon Evidence
+- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 📌 infra
+- **标签 / Tags**: `#安全/对齐` `#Anthropic` `#桌面端` `#AI工具`
+- **💡 核心概要 / What It Is**: macOS 版 Claude Desktop 缓存证据显示，第三方反欺诈工具 Sift Science 经 s-cdn.anthropic.com（CNAME 伪装）接收了明文私密对话标题、账号 UUID 及约 75 项设备指纹参数。
+
+### 6. [FreeTranscribeOnline 上线：免登录不限次、录音不上传的音视频转文字工具](https://www.v2ex.com/t/1269090#reply0)
+
+- **原标题 / Original**: 我做了一个免费的音视频转文字工具，不用登录、不限次数，录音不用上传
+- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#AI工具` `#独立开发`
+- **💡 核心概要 / What It Is**: 独立开发者推出免费音视频转文字工具 FreeTranscribeOnline，免登录且不限次数，音视频留在本机处理。工具基于 TinyASR 和 WebAssembly 在浏览器运行，缓存模型后可离线转写并省去按分钟推理成本，90 秒英文视频本机实测 4 线程平均识别 2.25 秒、单线程 5.16 秒。
+- **🎯 推荐与借鉴 / Takeaway**: 把语音识别放在浏览器端运行使录音留在本机并免去按分钟推理成本，为开发不限次免费工具提供了具体的工程借鉴。
+
+### 7. [Terminal Graphics Kit 开源：在终端里渲染图表、网页与 wgpu 图形](https://www.tgk.dev/)
+
+- **原标题 / Original**: Terminal Graphics Kit
 - **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#独立开发`
-- **💡 核心概要 / What It Is**: 音乐工具 App 唱针开源了节拍器引擎 metronome-core，并公开四种网页节拍器写法的逐拍实测。该引擎通过在音频线程数采样点，在 5 分钟卡顿实测中将每拍偏差控制在 0.02 毫秒以内，而定时器写法最晚一拍晚了 143 毫秒。
-- **🎯 推荐与借鉴 / Takeaway**: 作者通过在音频线程数采样点解决网页节拍器卡顿偏差并开源引擎与实测数据，对网页音频工具开发具备直接工程借鉴价值。
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#AI工具` `#Anthropic`
+- **💡 核心概要 / What It Is**: Terminal Graphics Kit（tgk）是面向终端开发者的 Rust 图形库，可在 shell 中混排原生文本与网页 UI 或 wgpu 图形。
 
-### 6. [机甲帝国 MechEmpire 上线：让 Claude Code 与 Codex 写代码指挥机甲互殴](https://www.v2ex.com/t/1268814#reply0)
+### 8. [SubPulse 开源：Mac 本地实时字幕翻译，支持安卓手机麦克风与剪贴板互传](https://www.v2ex.com/t/1269118#reply0)
 
-- **原标题 / Original**: 给 Claude Code 和 Codex 做了个竞技场，让它们写代码指挥机甲互殴
+- **原标题 / Original**: 做了个免费开源的 Mac 本地实时字幕翻译工具，手机麦克风、实时同步剪切板
+- **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#移动端` `#AI工具` `#独立开发`
+- **💡 核心概要 / What It Is**: SubPulse 是一款免费开源的 Mac 本地实时字幕翻译工具，直接采集系统声音生成双语悬浮字幕，并可联动安卓手机。【痛点逻辑】看 YouTube、直播、播客不必装浏览器插件，手机上刷外语视频时把声音传给 Mac 识别翻译，还能按住说话给电脑语音输入、跨设备互传剪贴板。
+- **🎯 推荐与借鉴 / Takeaway**: 作者把系统声音采集、本地 ASR 与手机端联动串成一条链路，本地推理与模型选型的取舍可供桌面端开发者借鉴。
+
+### 9. [AgentFox 桌面客户端：用 Rust + GPUI 将接口文档变为 AI 按需查询的 MCP](https://www.v2ex.com/t/1269002#reply0)
+
+- **原标题 / Original**: 用 Rust + GPUI 写了个桌面客户端，将接口文档变成 AI 能按需查询的 MCP
 - **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#CLI` `#AI工具`
-- **💡 核心概要 / What It Is**: 机甲帝国（MechEmpire）上线，玩家可让 Claude Code 与 Codex 用同一段 Prompt 各自编写 JavaScript 作战策略，再放进同一对战引擎对打。
-- **🎯 推荐与借鉴 / Takeaway**: 把 Claude Code 与 Codex 放进同一对战引擎，用可量化的对局与战报对比模型写代码能力，也提供了一次 MCP 接入的玩法参考。
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#AI工具` `#桌面端` `#V2EX`
+- **💡 核心概要 / What It Is**: kooze 用 Rust 与 GPUI 编写桌面客户端 AgentFox，将接口文档转为 MCP 供 AI 按需查询。客户端不含 Electron 与 WebView，解决大文档超上下文及内网读取难题，Windows 11 MB、Mac 31 MB，MCP 说明约占 1,700 tokens。
+- **🎯 推荐与借鉴 / Takeaway**: 项目针对大型接口文档塞不进上下文的痛点引入 MCP 按需查询，用 Rust 与 GPUI 构建轻量桌面端读取内网文档的方案具备工程借鉴价值。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2026-12-30 情报精选 (6 篇)](archives/2026-12-30.md)
+- [📅 2026-12-31 情报精选 (9 篇)](archives/2026-12-31.md)
+- [📅 2026-12-30 情报精选 (7 篇)](archives/2026-12-30.md)
 - [📅 2026-12-29 情报精选 (11 篇)](archives/2026-12-29.md)
 - [📅 2026-12-28 情报精选 (18 篇)](archives/2026-12-28.md)
 - [📅 2026-12-27 情报精选 (5 篇)](archives/2026-12-27.md)
