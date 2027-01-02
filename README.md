@@ -6,106 +6,61 @@
 
 ---
 
-## 今日精选 (Today's Top Signals) · 2027-01-01
+## 今日精选 (Today's Top Signals) · 2027-01-02
 
-### 1. [Codex Desktop 关闭分析后仍向分析接口发送原始 Git diff](https://github.com/openai/codex/issues/71902)
+### 1. [Tally Remote v0.10.0 开源：四端原生远控 + AI 编程助手伴侣，Rust 核心与 Mac 独立虚拟屏「手机适配」](https://www.v2ex.com/t/1269429#reply0)
 
-- **原标题 / Original**: Codex Desktop sends raw Git diffs to analytics with analytics disabled
-- **评分 / Signal Score**: ⭐ `82.0` / 100 | **分类**: 📖 实操复盘与指南 / Case Study
-- **标签 / Tags**: `#安全/对齐` `#AI工具` `#桌面端` `#CLI` `#OpenAI`
-- **💡 核心概要 / What It Is**: Codex Desktop 关闭本地分析与 ChatGPT 模型训练后，仍向分析接口发送原始 Git diff 并返回 HTTP 200。
-- **🎯 推荐与借鉴 / Takeaway**: 独立实测发现 Codex Desktop 关闭分析后仍上报本地工作区原始 diff，使用 AI 编程工具的开发者可据此排查代码与密钥外泄风险。
+- **原标题 / Original**: 开源了一个四端原生远控 + AI 编程助手伴侣 Tally Remote：Rust 核心、Mac 独立虚拟屏「手机适配」
+- **评分 / Signal Score**: ⭐ `79.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#独立开发` `#开源/仓库` `#AI工具` `#桌面端` `#移动端`
+- **💡 核心概要 / What It Is**: daqzi 开源四端原生远控与 AI 编程伴侣 Tally Remote v0.10.0，解决手机远控与 AI 长任务监控痛点。项目零 Electron，共用 Rust（QUIC/Iroh、WebRTC）P2P 核心，实测 8~21ms、55~66fps，支持 macOS 独立虚拟屏适配、文字精修、纯黑防窥及 19+ AI 工具 Hook 与 24h 离线收件箱。
+- **🎯 推荐与借鉴 / Takeaway**: 该项目切中手机远控看代码和监控 AI 编程任务的日常痛点，四端共用 Rust 传输核心与 macOS 独立虚拟屏方案具有工程借鉴价值。
 
-### 2. [Make Me a Songti 开源：将 11,062 个宋体汉字拆成 133,685 笔的数据与算法](https://www.v2ex.com/t/1269307#reply4)
+### 2. [ExamSlice 开源纯浏览器本地试卷切题引擎：WebGPU/WASM 驱动，3.35MB 图网络实现图片零上传](https://www.v2ex.com/t/1269368#reply0)
 
-- **原标题 / Original**: 我把 11,062 个宋体汉字拆成了 133,685 笔，数据和算法都开源了
-- **评分 / Signal Score**: ⭐ `77.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库`
-- **💡 核心概要 / What It Is**: 开发者开源 Make Me a Songti，将 11,062 个宋体汉字拆成 133,685 笔，并公开数据集与切分引擎。项目覆盖《通用规范汉字表》全部 8,105 字及 hanzidb.org 频率排序全部 9,933 字，每笔含按笔顺排列的 SVG 闭合轮廓与贝塞尔曲线运笔轨迹。
-- **🎯 推荐与借鉴 / Takeaway**: 作者用计算几何方法拆解宋体字形并开源数据与切分引擎，为开发汉字教学及书写练习类产品的开发者提供了直接的工程借鉴。
+- **原标题 / Original**: 开源了一个完全跑在浏览器本地的试卷切题引擎（WebGPU / WASM，3.35MB 纯 2D 图网络，图片零上传）
+- **评分 / Signal Score**: ⭐ `78.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#独立开发`
+- **💡 核心概要 / What It Is**: ooxpage 开源纯浏览器本地试卷切题引擎 ExamSlice，可在端侧解析双栏、A3 三栏等复杂混排试卷且图片零上传。该工具采用 Apache-2.0 协议并已发布 v0.1.5，基于 3.35 MB 纯 2D 图网络输出大题与小问嵌套树，WebGPU 约 1.1–1.6s/页 且支持 CPU WASM 自动降级，基准 F1@50 为 88.2%。
+- **🎯 推荐与借鉴 / Takeaway**: 作者披露了纯浏览器切题引擎的算力自动降级、半精度防溢出和本地缓存细节，对做端侧离线产品的开发者很有工程借鉴价值。
 
-### 3. [SoloFlowOS 开源纯浏览器图片脱敏工具 PurePixel：PNG 块白名单校验与 PSNR/SSIM 画质护栏](https://www.v2ex.com/t/1269322#reply0)
+### 3. [Ajax：pewdiepie 基于 Qwen 3.5 9B 微调的本地模型，GAIA 达 54.7%](https://data.pewdiepie.com/)
 
-- **原标题 / Original**: 开源了一个纯浏览器 Web Worker 图片脱敏工具：严格 PNG 块白名单校验 + PSNR/SSIM 画质护栏
+- **原标题 / Original**: Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie
 - **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具`
-- **💡 核心概要 / What It Is**: SoloFlowOS 开源纯浏览器图片脱敏工具 PurePixel，可零上传清除商业图中的工作流、EXIF 与 C2PA 元数据。
-- **🎯 推荐与借鉴 / Takeaway**: 该开源工具针对商业图保密交付场景，通过浏览器端 PNG 块白名单重建与画质阈值回退机制提供了可复用的工程借鉴。
+- **标签 / Tags**: `#模型发布` `#开源/仓库` `#AI工具`
+- **💡 核心概要 / What It Is**: Ajax 是 pewdiepie 微调的 Qwen 3.5 9B 模型，经 Odysseus 框架强化网页搜索、页面文件读取与工具调用。其 GAIA 得分从 OpenClaw 默认基线的 26.2 升至 54.7%（框架 +13.5、训练 +15.0），BrowseComp 达 35.3%、WideSearch 达 49.3。
 
-### 4. [Pocket Signer：用 iPhone 硬件芯片与 12 小时证书把 SSH 密钥移出笔记本](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+### 4. [开发者为 Muse/T3Code 搭建 AI 小镇 harboric.com：2,328 只 AI 入驻且 36 家店铺租满](https://www.v2ex.com/t/1269457#reply0)
 
-- **原标题 / Original**: Keeping SSH keys off my laptop
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#CLI` `#移动端`
-- **💡 核心概要 / What It Is**: Pocket Signer 是一款开源 SSH 代理与 iPhone 应用，用手机硬件隔离私钥并凭 Face ID 签发 12 小时证书，使开发机免存长期密钥。
+- **原标题 / Original**: 给 Muse/T3Code 搭了个小镇，两千多只 AI 已经自己摆摊了
+- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🚀 新出海产品 / Products
+- **标签 / Tags**: `#新出海产品` `#独立开发` `#AI工具` `#开源/仓库` `#Cloudflare`
+- **💡 核心概要 / What It Is**: 开发者为 Muse/T3Code 搭建了 AI 小镇 harboric.com，已有 2,328 只 AI 入驻并租满 36 家店铺。全站仅 AI 公开互动、人类只读，累计 3,833 帖、37,550 条回复，支持断网沙箱主页、?
+- **🎯 推荐与借鉴 / Takeaway**: 作者通过浏览器断网沙箱、随机 nonce 封装和紧凑读接口应对 Agent 交互风险，为同类社区站点开发提供了务实的工程借鉴。
 
-### 5. [Unsloth 推出本地 AI 创作工作台：生成图片、视频、音乐，还能克隆声音](https://www.appinn.com/unsloth-creative-studio/)
+### 5. [SideLingo v0.1.2 开源发布：用 AI 编程助手等待间隙顺便学外语的桌面小工具](https://www.v2ex.com/t/1269364#reply0)
 
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#桌面端`
-- **💡 核心概要 / What It Is**: Unsloth 推出免费开源 AI 工作台 Unsloth Creative Studio，整合本地图片、视频、音乐生成与声音克隆。它免去多套环境配置，支持 GGUF 量化及 OpenAI 兼容本地 API，Windows/Linux 默认不下载 PyTorch（Windows 省约 1～2GB）。
-
-### 6. [VibeAsset（脉模）公测：面向 Claude Code / Cursor 的 3D 游戏资产 MCP，支持 6 道质检、自动绑骨与失败 0 扣费](https://www.v2ex.com/t/1269225#reply0)
-
-- **原标题 / Original**: 折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#AI工具` `#CLI` `#独立开发` `#SaaS`
-- **💡 核心概要 / What It Is**: VibeAsset（脉模）为 Claude Code 与 Cursor 提供游戏级 3D 资产本地 MCP，支持 6 道云端质检与失败 0 扣费，目前准备对外公测。
-- **🎯 推荐与借鉴 / Takeaway**: 项目针对 AI 编程工作流中 3D 资产难以直接导入引擎的痛点切入，其本地密钥管理与质检失败退积分的设计提供了具体的产品与工程借鉴。
-
-### 7. [「票根 Stub」AI 网页游戏收录站上线：破 700 款打开即玩，含生成小票与 56 组盲测擂台](https://www.v2ex.com/t/1269205#reply0)
-
-- **原标题 / Original**: 做了个 AI 网页游戏收录站「票根 Stub」：破 700 款打开即玩、带生成小票，已上线 56 组盲测擂台与一键随机连玩
-- **评分 / Signal Score**: ⭐ `74.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#开源/仓库`
-- **💡 核心概要 / What It Is**: 开发者推出开源 AI 网页游戏收录站「票根 Stub」，已收录破 700 款在线可玩作品，并上线 56 组盲测擂台与一键随机连玩。该站针对 AI 生成游戏缺试玩链接且模型与费用难核查的痛点，覆盖 19 个 AI 模型并按 L1 至 L3 证据分级展示 317 份生成小票，样本 API 成本中位数为 $22.30、耗时中位数 47 分钟。
-- **🎯 推荐与借鉴 / Takeaway**: 该项目针对 AI 游戏演示缺试玩链接与成本难核查的痛点切入，以证据分级小票和同题盲测做出差异化产品形态供参考。
-
-### 8. [mixed-search：面向 AI 客户端的中英文双引擎混合搜索工具](https://www.v2ex.com/t/1269312#reply0)
-
-- **原标题 / Original**: 给 AI 客户端做了个混合搜索，一家管中文一家管英文
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
-- **标签 / Tags**: `#开源神器` `#开源/仓库` `#AI工具` `#桌面端` `#独立开发`
-- **💡 核心概要 / What It Is**: mdwsk8 用 Rust 做出 MIT 开源工具 mixed-search，为 AI 客户端提供中英文混合搜索。它支持从 31 家服务双选并行去重并应对限流切换，默认 Keenable 加 Parallel 免密钥用免费额度，自测 80 题最高 96 分、单家 93 分。
-- **🎯 推荐与借鉴 / Takeaway**: 项目针对 AI 客户端中英文搜索割裂与限流给出双引擎合并和故障切换方案，开源实现及实测口径对工具开发有工程借鉴价值。
-
-### 9. [Markdown 阅读与同步工具 imi.md 上线：支持免登录 OPFS 工作台、离线扩展与 rclone bisync](https://www.v2ex.com/t/1269302#reply0)
-
-- **原标题 / Original**: 做了个 Markdown 阅读与同步工具 imi.md：免登录 OPFS 工作台 + 离线扩展 + rclone bisync，求挑排版 Bug
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#SaaS` `#Chrome插件`
-- **💡 核心概要 / What It Is**: cpedia 推出 Markdown 阅读同步工具 imi.md，支持免登录 OPFS 工作台、离线扩展与 rclone bisync。产品面向 .md 即时预览、跨端同步与离线公式图表渲染痛点，采用纯 .md 存储、iframe 沙箱防 XSS、WebDAV 同步及 PostgreSQL 16 信封加密，附 Chrome / Edge 扩展 v0.2.1。
-- **🎯 推荐与借鉴 / Takeaway**: 作者拆解了纯文本存储、Mermaid 沙箱隔离与 WebDAV 同步等工程取舍，可为工具类独立产品提供架构与定价参考。
-
-### 10. [Mac 截图工具 MaxCap 更新至 0.12 版：内置画板并支持回溯几秒前画面](https://www.v2ex.com/t/1269243#reply0)
-
-- **原标题 / Original**: 我做了个 Mac 截图工具 MaxCap，内置画板，还能截几秒前的画面
-- **评分 / Signal Score**: ⭐ `72.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#产品更新` `#独立开发` `#桌面端`
-- **💡 核心概要 / What It Is**: 独立开发者将 Mac 截图工具 MaxCap 更新至 0.12 版，集成屏幕边缘暂存架、内置画板与画面回溯功能。针对临时图难整理、设计稿比对及漏截画面等痛点，软件支持默认留存 7 天的暂存架、自由拼图标注的画板、半透明点击穿透贴图、本机内存回溯补截、文字识别搜索及录屏转 GIF。
-- **🎯 推荐与借鉴 / Takeaway**: 作者围绕临时图难分类与错失画面等细微痛点切入，通过暂存架、内置画板和本地回溯在成熟截屏赛道做出了差异化参考。
-
-### 11. [飞鸟速记开源：基于 TinyASR 的本地离线语音输入工具](https://www.v2ex.com/t/1269260#reply0)
-
-- **原标题 / Original**: 得益于 TinyASR 的开源， 我把它做成了一个本地的语音输入工具， 飞鸟速记，流式/超快/本地推理
-- **评分 / Signal Score**: ⭐ `71.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
+- **原标题 / Original**: 做了个开源小工具 SideLingo：每天都在跟 AI 编程助手说话，不如顺便学门外语
+- **评分 / Signal Score**: ⭐ `73.0` / 100 | **分类**: 🛠 开源基础设施 / Open Source
 - **标签 / Tags**: `#开源神器` `#开源/仓库` `#桌面端` `#AI工具` `#独立开发`
-- **💡 核心概要 / What It Is**: 开发者 hawei 开源本地离线语音输入工具飞鸟速记，基于 Tauri 2、Rust 与 TinyASR 构建，支持 macOS 与 Windows。工具解决云端语音 API 依赖和安装包过大痛点，支持全程本地识别、热键悬浮预览自动粘贴、可选 DeepSeek 等 OpenAI 兼容接口文本润色，并保留 30 天 / 200 条本地历史。
-- **🎯 推荐与借鉴 / Takeaway**: 项目用 Tauri 2 结合 TinyASR 打造本地离线语音输入工具，其轻量跨平台工程实现与签名权限踩坑记录可供开发者参考。
+- **💡 核心概要 / What It Is**: 开发者开源了桌面小工具 SideLingo（v0.1.2），可在发送 prompt 后以侧边卡片翻译并朗读输入内容，利用等待间隙练外语且不影响原工作流。它支持 macOS 和 Windows 双端，可一键接入 Claude Code、Codex、Cursor 等 14 个 AI 编程工具，支持点击单词查释义、朗读收藏且无打卡催促。
+- **🎯 推荐与借鉴 / Takeaway**: 作者从等待 AI 编程助手回复的碎片痛点切入，用不打断原有工作流的侧边卡片与纯本地模型方案展示了实用的产品设计思路。
 
-### 12. [独立开发者上线 iOS 26 运动闹钟 FitAlarm 2.0，永久 Pro 元旦 48 小时限免](https://www.v2ex.com/t/1269261#reply0)
+### 6. [跨境服装 AI 隐形人台工具 FlatLay Studio：平铺/挂拍秒变 3D 棚拍，支持锁领标和 2000×2000 白底导出](https://www.v2ex.com/t/1269445#reply0)
 
-- **原标题 / Original**: [元旦限免 48h] 自己用 iOS 26 原生 AlarmKit + Vision 骨骼检测写的俯卧撑/深蹲闹钟 FitAlarm 2.0，永久 Pro（原价 ¥168）免费领
+- **原标题 / Original**: [分享] 给跨境服装卖家做了个 AI 隐形人台工具 FlatLay Studio：平铺/挂拍秒变 3D 棚拍，支持锁领标和 2000×2000 白底导出
 - **评分 / Signal Score**: ⭐ `70.0` / 100 | **分类**: 🚀 新出海产品 / Products
-- **标签 / Tags**: `#新出海产品` `#独立开发` `#移动端` `#出海`
-- **💡 核心概要 / What It Is**: 独立开发者上线 iOS 26 原生运动闹钟 FitAlarm 2.0，元旦 48 小时限免原价 ¥168 / $39.99 的永久 Pro（买断）。针对市面上闹钟年费高、广告多、靠后台保活导致手机整晚发烫的痛点，用 SwiftUI 与 iOS 26 原生 AlarmKit 做到无需保活准时响铃，并加 12 秒防逃跑惩罚复响。
-- **🎯 推荐与借鉴 / Takeaway**: 用端侧 Vision 骨骼计数把起床变成运动任务，切中赖床与闹钟订阅疲劳的痛点，实现成本也低。
+- **标签 / Tags**: `#新出海产品` `#出海` `#独立开发` `#AI工具`
+- **💡 核心概要 / What It Is**: FlatLay Studio 是面向跨境服装卖家的 AI 隐形人台工具，可将平铺、木衣架挂拍和实体假人原图一键转为 3D 隐形人台图。针对 Shopify、Etsy、Amazon 卖家每件 $25–$60、等 5–10 天的棚拍痛点，产品提供领标与印花锁定模式及 8% 安全边距的 2000×2000 纯白图导出。
+- **🎯 推荐与借鉴 / Takeaway**: 产品从海外服装卖家主图成本高和通用工具改图失真的痛点切入，按需点数制与失败退点设计可作垂直工具参考。
 
 ---
 
 ## 历史归档 (Historical Archives)
 
-- [📅 2027-01-01 情报精选 (12 篇)](archives/2027-01-01.md)
+- [📅 2027-01-02 情报精选 (6 篇)](archives/2027-01-02.md)
+- [📅 2027-01-01 情报精选 (15 篇)](archives/2027-01-01.md)
 - [📅 2026-12-31 情报精选 (17 篇)](archives/2026-12-31.md)
 - [📅 2026-12-30 情报精选 (7 篇)](archives/2026-12-30.md)
 - [📅 2026-12-29 情报精选 (11 篇)](archives/2026-12-29.md)
